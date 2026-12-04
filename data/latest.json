@@ -1,63 +1,61 @@
 [
   {
-    "source": "weworkremotely",
-    "title": "Business Process Engineer",
-    "company": "Think Ahead",
-    "location": "USA Only",
-    "salary": "",
+    "source": "remoteok",
+    "title": "Senior Sales Engineer - Bay Area",
+    "company": "Saviynt",
+    "location": "US Only",
+    "salary": "$180,000 - $210,000",
     "tags": [
-      "Full-Stack Programming",
-      "Full-Time"
+      "sales"
     ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/think-ahead-business-process-engineer",
-    "description": "Headquarters: United States AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. At AHEAD, we prioritize creating a culture of belonging, where all perspectives and voices are represented, valued, respected, and heard. We create space…"
+    "posted_at": "2026-12-03",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-bay-area-saviynt-1138481",
+    "description": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce compliance costs. Built for the AI age, Saviynt is today helping organizations safely accelerate their deployment and usage of AI. Saviynt is…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Sales Engineer - San Francisco, Bay Area",
+    "company": "Saviynt",
+    "location": "US Only",
+    "salary": "$180,000 - $210,000",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-sales-engineer-san-francisco-bay-area-saviynt-1138480",
+    "description": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce compliance costs. Built for the AI age, Saviynt is today helping organizations safely accelerate their deployment and usage of AI. Saviynt is…"
   },
   {
     "source": "weworkremotely",
-    "title": "Business Quality Analyst",
-    "company": "Think Ahead",
+    "title": "Pre-Sales FDE - AI Solutions (Gracenote Division)",
+    "company": "The Nielsen Company",
     "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "Full-Stack Programming",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/think-ahead-business-quality-analyst",
-    "description": "Headquarters: United States AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. At AHEAD, we prioritize creating a culture of belonging, where all perspectives and voices are represented, valued, respected, and heard. We create space…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Director/Vice President, App-Install Campaigns",
-    "company": "Z1 Tech",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "Full-Stack Programming",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/z1-tech-director-vice-president-app-install-campaigns",
-    "description": "Headquarters: United States Mobile Performance (App-Install) Full-time Remote VDO.AI is expanding its mobile performance advertising division to help mobile app marketers acquire, engage, and retain high-value users at scale. Building on our established global ad-tech footprint, our proprietary performance technology connects mobile advertisers with premium in-app supply to drive measurable user…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Enterprise Account Executive (Philadelphia)",
-    "company": "Abnormal",
-    "location": "Anywhere in the World",
     "salary": "",
     "tags": [
       "Sales and Marketing",
       "Full-Time"
     ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/abnormal-enterprise-account-executive-philadelphia",
-    "description": "Headquarters: Remote - USA About the Role Abnormal AI is looking for an Enterprise Account Executive to join the East team. This team sells our security solutions to enterprise-level accounts within a defined territory (Philadelphia). The ideal candidate for the role will be local to the Philadelphia or Southern New Jersey area and have the following skillset: Proven hunter with a disciplined app…"
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/the-nielsen-company-pre-sales-fde-ai-solutions-gracenote-division",
+    "description": "Headquarters: Remote, Remote, United States Company Description At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary results. Our talented, global workforce is dedicated to capturing audience engagement with content - wherever and whenever it’s consumed. Together, we are prou…"
   },
   {
     "source": "weworkremotely",
-    "title": "Registered Nurse - CCM",
+    "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
+    "company": "Dropbox",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-finance-transformation-project-manager-fp-a-record-to-report-internal-audit-1",
+    "description": "Headquarters: Remote - US: Select locations Role Description The Finance Transformation team helps the CFO organization improve how Finance work gets done through AI, automation, self-service tools and process redesign. We turn business problems into prioritized roadmaps, build practical solutions, and stay involved through validation, adoption and measurement of results. We partner with Finance…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Medical Assistant - Hawaii",
     "company": "Cadence Health",
     "location": "Anywhere in the World",
     "salary": "",
@@ -65,27 +63,55 @@
       "All Other Remote",
       "Full-Time"
     ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/cadence-health-registered-nurse-ccm",
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant-hawaii",
     "description": "Headquarters: Remote Cadence is the clinical AI company automating the treatment of chronic disease. Its Clinical Intelligence takes on the routine, high-volume work of chronic care – monitoring patients, surfacing risks, and coordinating action – so clinicians can focus on the decisions that require them. Grounded in partnerships with more than 20 leading health systems, deep EMR integrations, d…"
   },
   {
     "source": "weworkremotely",
-    "title": "Account Executive, Commercial / Mid-Market, Northeast France (Lille-area)",
-    "company": "Everpure",
+    "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
+    "company": "Dropbox",
     "location": "Anywhere in the World",
     "salary": "",
     "tags": [
-      "Sales and Marketing",
+      "Product",
       "Full-Time"
     ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-commercial-mid-market-northeast-france-lille-area",
-    "description": "Headquarters: Remote, France Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosy…"
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-finance-transformation-project-manager-fp-a-record-to-report-internal-audit",
+    "description": "Headquarters: Remote - Canada: Select locations Role Description The Finance Transformation team helps the CFO organization improve how Finance work gets done through AI, automation, self-service tools and process redesign. We turn business problems into prioritized roadmaps, build practical solutions, and stay involved through validation, adoption and measurement of results. We partner with Fina…"
   },
   {
     "source": "weworkremotely",
-    "title": "Account Executive, Commercial (Honolulu)",
+    "title": "Senior Mailroom Administrator",
+    "company": "Upstart",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "All Other Remote",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-mailroom-administrator",
+    "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Senior Legal Counsel, Capital Markets",
+    "company": "Upstart",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "All Other Remote",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-legal-counsel-capital-markets",
+    "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Account Executive, Public Sector - Defense",
     "company": "Everpure",
     "location": "Anywhere in the World",
     "salary": "",
@@ -93,9 +119,481 @@
       "Sales and Marketing",
       "Full-Time"
     ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-public-sector-defense",
+    "description": "Headquarters: Paris, France; Remote, France Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the b…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Account Executive, Commercial - East Germany",
+    "company": "Everpure",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Sales and Marketing",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-commercial-east-germany",
+    "description": "Headquarters: Remote, Germany Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecos…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Senior Corporate Counsel",
+    "company": "Smartsheet",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "All Other Remote",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/smartsheet-senior-corporate-counsel",
+    "description": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Senior Value Engineer",
+    "company": "Celonis",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Full-Stack Programming",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer",
+    "description": "Headquarters: Remote, Finland Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model — which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "QA Analyst, Keeper App (Backend & Platform)",
+    "company": "Keeper Security",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Back-End Programming",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform",
+    "description": "Headquarters: Remote, US Keeper Security is hiring a talented QA Analyst to join our Keeper App team and focus on testing the backend systems that power Keeper’s enterprise applications, including EPM, Vault and Admin Console. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas. Keeper’s cybersecu…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "QA Analyst, Console",
+    "company": "Keeper Security",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console",
+    "description": "Headquarters: Remote, US Keeper Security is hiring an experienced QA Analyst to join our Console team and help ensure the quality, reliability and usability of Keeper’s enterprise Admin Console applications. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas. Keeper’s cybersecurity software is tr…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Operations Manager",
+    "company": "Coinbase",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Management and Finance",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/coinbase-operations-manager",
+    "description": "Headquarters: Remote - Singapore Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for c…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Money Laundering Reporting Officer, ADGM",
+    "company": "Coinbase",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "All Other Remote",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/coinbase-money-laundering-reporting-officer-adgm",
+    "description": "Headquarters: Remote - UAE Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complac…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Enterprise Account Executive",
+    "company": "Okta",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Sales and Marketing",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/okta-enterprise-account-executive",
+    "description": "Headquarters: Texas Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Senior Full-Stack Engineer",
+    "company": "Mercury",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Full-Stack Programming",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer",
+    "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this relentless struggle, the trim tab emerges as an ingenious yet understated marvel. Just as the wheel revolutionized transportation by easing movem…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Principal Technical Marketing Engineer  | Spain | Remote",
+    "company": "Grafana Labs",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-principal-technical-marketing-engineer-spain-remote",
+    "description": "Headquarters: Spain (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to A…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Principal Technical Marketing Engineer  | Ireland | Remote",
+    "company": "Grafana Labs",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-principal-technical-marketing-engineer-ireland-remote",
+    "description": "Headquarters: Republic of Ireland (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and obse…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Customer Success Manager",
+    "company": "Sonatype",
+    "location": "UK Only",
+    "salary": "",
+    "tags": [
+      "Customer Support",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/sonatype-customer-success-manager",
+    "description": "Headquarters: UK - Remote Sonatype is the company helping enterprises build with confidence in the AI era. Trusted by thousands of enterprises and millions of developers, Sonatype gives organizations the intelligence and automated governance to manage the open source, AI-generated, and third-party components that power modern software. As the steward of Maven Central and the company behind Nexus…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Senior Product Manager",
+    "company": "Onit",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/onit-senior-product-manager",
+    "description": "Headquarters: Remote - USA About Onit: We're redefining the future of legal operations through the power of AI. Our cutting-edge platform streamlines enterprise legal management, matter management, spend management and contract lifecycle processes, transforming manual workflows into intelligent, automated solutions. We’re a team of innovators using AI at the core to help legal departments become…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Senior Frontend Software Engineer, Personal Loans",
+    "company": "Upstart",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Front-End Programming",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-frontend-software-engineer-personal-loans",
+    "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Principal Technical Marketing Engineer  | Germany | Remote",
+    "company": "Grafana Labs",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-principal-technical-marketing-engineer-germany-remote",
+    "description": "Headquarters: Germany (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Senior Enterprise Security Engineer",
+    "company": "Upstart",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-enterprise-security-engineer",
+    "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "IT Systems Engineer, Client Platform Engineer, ChromeOS",
+    "company": "Anthropic",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-03",
+    "url": "https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-client-platform-engineer-chromeos",
+    "description": "Headquarters: Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, a…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Growth Marketing Manager",
+    "company": "LiveKit",
+    "location": "US Only",
+    "salary": "$150,000 - $204,000",
+    "tags": [
+      "marketing"
+    ],
     "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/everpure-account-executive-commercial-honolulu",
-    "description": "Headquarters: Remote, Hawaii Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosy…"
+    "url": "https://remoteOK.com/remote-jobs/remote-growth-marketing-manager-livekit-1138475",
+    "description": "About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively facilitating billions of calls each year. Â A…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Enterprise Account Executive - Japan",
+    "company": "ElevenLabs",
+    "location": "Asia",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-japan-elevenlabs-1138473",
+    "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreesse…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Manager, Enterprise Sales - Germany",
+    "company": "Zip",
+    "location": "Europe",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-manager-enterprise-sales-germany-zip-1138472",
+    "description": "About Zip Zip is the AI platform for enterprise procurement â built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The worldâs most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more.…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Engagement Manager - EMEA",
+    "company": "ClickHouse",
+    "location": "UK Only",
+    "salary": "",
+    "tags": [
+      "customer support"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-emea-clickhouse-1138471",
+    "description": "ClickHouse is the open-source, real-time analytical database behind a lot of today's AI. More than 5,000 companies build on ClickHouse, including Anthropic, OpenAI, Tesla and Meta. As an Engagement Manager on our team, you run the operational side of our consulting projects. You make sure the right people are on the right work at the right time, that every project is scoped, scheduled, tracked an…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Engagement Manager - APJ",
+    "company": "ClickHouse",
+    "location": "Asia",
+    "salary": "",
+    "tags": [
+      "customer support"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-engagement-manager-apj-clickhouse-1138470",
+    "description": "ClickHouse is the open-source, real-time analytical database behind a lot of today's AI. More than 5,000 companies build on ClickHouse, including Anthropic, OpenAI, Tesla and Meta. As an Engagement Manager on our team, you run the operational side of our consulting projects. You make sure the right people are on the right work at the right time, that every project is scoped, scheduled, tracked an…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Customer Success Manager, Israel",
+    "company": "TRM Labs",
+    "location": "EMEA",
+    "salary": "",
+    "tags": [
+      "customer support"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-israel-trm-labs-1138469",
+    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. At TRM Labs, our Deployme…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Marketing Insights Analyst, Growth Marketing",
+    "company": "Coinbase",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "marketing"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-marketing-insights-analyst-growth-marketing-coinbase-1138466",
+    "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isnât a place for complacency. Itâs a place to b…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Account Executive, Healthcare (BeLux)",
+    "company": "Everpure",
+    "location": "Europe",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-account-executive-healthcare-belux-everpure-1138465",
+    "description": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwor…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Customer Success Engineer, Northeast",
+    "company": "Cribl",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "customer support"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-customer-success-engineer-northeast-cribl-1138461",
+    "description": "Join the company thatâs building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the worldâs biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and infrastructure reality. As the AI Platform for Telemetry, we give customers the choice, control, and flexibility to manage and analyze telemetry for…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Customer Success Manager",
+    "company": "Pantheon Systems, Inc",
+    "location": "North America",
+    "salary": "",
+    "tags": [
+      "customer support"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-pantheon-systems-inc-1138458",
+    "description": "About Pantheon Pantheon brings together exceptional builders who take ownership, drive meaningful impact, and shape whatâs next for the web. We help professionals create, run, and evolve the sites that matter across teams and frameworks through our WebOps operating model. Our governed platform is built for AI-era speed and productivity, helping teams move fast and stay in control. We power more…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Revenue Operations Manager - Customer Success",
+    "company": "Pantheon Systems, Inc",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "customer support"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-revenue-operations-manager-customer-success-pantheon-systems-inc-1138457",
+    "description": "About Pantheon Pantheon brings together exceptional builders who take ownership, drive meaningful impact, and shape whatâs next for the web. We help professionals create, run, and evolve the sites that matter across teams and frameworks through our WebOps operating model. Our governed platform is built for AI-era speed and productivity, helping teams move fast and stay in control. We power more…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Machine Learning Engineer, Personalization",
+    "company": "Spotify",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452",
+    "description": "We are looking for a Senior Machine Learning Engineer to join the Deepend team within Personalization. Our team is working at the forefront of machine learning innovation, leveraging cutting-edge large language models (LLMs) and advanced deep learning techniques to shape the future of personalization. You will have the opportunity to tackle complex technical challenges, explore emerging AI techno…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Version2.ai Business Development Representative",
+    "company": "Givzey",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-version2-ai-business-development-representative-givzey-1138443",
+    "description": "About Givzey and Version2.ai Join one of the fastest-growing companies in AI. Givzey is a B2B SaaS technology company serving the nonprofit sector, with a mission to unlock more generosity through AI-powered donor engagement. At the center of that work is Version2.ai, home of the Virtual Engagement Officer (VEO): an autonomous AI fundraiser that manages a donor portfolio, builds relationships, an…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Account Executive",
+    "company": "EULER",
+    "location": "Worldwide",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-account-executive-euler-1138438",
+    "description": "Account Executive (AE) Location: Remote (Must accommodate US working hours) About Us Partnerships are the future of go-to-market. They drive 30-50% of company revenue, yet most partner teams are stuck with spreadsheets, email chains, and outdated CRMs - tools never built for partnerships at scale. The result? Wasted time, lost deals, and inefficiencies that kill growth. EULER is the AI-native PRM…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Customer Success Manager, Health Plans",
+    "company": "Urrly",
+    "location": "US Only",
+    "salary": "$160,000",
+    "tags": [
+      "customer support"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-success-manager-health-plans-urrly-1138435",
+    "description": "Senior Customer Success Manager, Health Plans Own the health-plan relationship, the launch, and the results - and help a growing AI healthcare company turn complex client programs into lasting value. About the Company Our client helps health plans engage, support, and guide their members through complex healthcare journeys. Its AI-native platform combines intelligent agents, healthcare data, anal…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Customer Success Manager, Financial Institutions",
+    "company": "TRM Labs",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "customer support"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-financial-institutions-trm-labs-1138434",
+    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The Deployment Strategist…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Customer Experience Specialist",
+    "company": "TRM Labs",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-customer-experience-specialist-trm-labs-1138433",
+    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. TRM's customers are inves…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Technical Support Engineer",
+    "company": "Nooks",
+    "location": "US Only",
+    "salary": "$100,000 - $110,000",
+    "tags": [
+      "customer support"
+    ],
+    "posted_at": "2026-12-02",
+    "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-nooks-1138432",
+    "description": "About Nooks.ai : Nooks is the Revenue Agent Platform where human sellers and AI agents work together to drive pipeline and win more deals. Sellers and agents operate within a single platform, sharing account context and infrastructure across the entire revenue lifecycle, from first touch to renewal. Trained on over a billion real sales interactions, Nooks agents learn and improve outcomes with ev…"
   },
   {
     "source": "weworkremotely",
@@ -110,20 +608,6 @@
     "posted_at": "2026-12-02",
     "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-web-designer-ai-native-mid-or-senior",
     "description": "Headquarters: Remote ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast. Location: Waltham, MA or Remote, U…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Senior Software Engineer - AI Platform",
-    "company": "ZoomInfo Technologies LLC",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "All Other Remote",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-ai-platform",
-    "description": "Headquarters: Bethesda, Maryland, United States; Remote-US-CA; Vancouver, Washington, United States; Waltham, Massachusetts, United States ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture t…"
   },
   {
     "source": "weworkremotely",
@@ -152,160 +636,6 @@
     "posted_at": "2026-12-02",
     "url": "https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-site-reliability",
     "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Product Marketing Manager, Dropbox Platform",
-    "company": "Dropbox",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Sales and Marketing",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/dropbox-product-marketing-manager-dropbox-platform",
-    "description": "Headquarters: Remote - US: Select locations Role Description Dropbox is expanding its role in the infrastructure that powers applications and AI. DBX Platform brings together developer offerings, including DBX Object Storage and the emerging DBX Agent Cloud offering. Our recent acquisition of Tigris, a globally distributed, S3-compatible object-storage platform, accelerates this direction. As Pro…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Senior Engineering Manager - Machine Learning Data Enablement",
-    "company": "Upstart",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Full-Stack Programming",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-engineering-manager-machine-learning-data-enablement",
-    "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Product Marketing Manager, DBX Platforms",
-    "company": "Dropbox",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Sales and Marketing",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/dropbox-product-marketing-manager-dbx-platforms",
-    "description": "Headquarters: Remote - Canada: Select locations Role Description Dropbox is expanding its role in the infrastructure that powers applications and AI. DBX Platform brings together developer offerings, including DBX Object Storage and the emerging DBX Agent Cloud offering. Our recent acquisition of Tigris, a globally distributed, S3-compatible object-storage platform, accelerates this direction. As…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Senior Applied AI Specialist",
-    "company": "LaunchDarkly",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "All Other Remote",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/launchdarkly-senior-applied-ai-specialist",
-    "description": "Headquarters: Remote - US About the Job: LaunchDarkly helps engineering teams release software faster while maintaining control in production. LaunchDarkly for AI extends that operating model to AI agents — helping teams configure, evaluate, release, observe, and improve agent behavior as they move from experimentation into production. We are hiring a Senior Applied AI Specialist to work with str…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Product Manager, AI Foundations",
-    "company": "Reddit",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Product",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/reddit-product-manager-ai-foundations",
-    "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of th…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Principal AI Security Specialist, BeNeLux & Nordics",
-    "company": "Zscaler",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "All Other Remote",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-ai-security-specialist-benelux-nordics",
-    "description": "Headquarters: Remote - Netherlands Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousan…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "AI Security Engineer",
-    "company": "Veracode",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/veracode-ai-security-engineer",
-    "description": "Headquarters: Burlington, MA OR US Remote Looking for an innovative, high-growth, multi-award-winning company in one of the hottest segments of the security market? Look no further than Veracode! Veracode is a global leader in Application Risk Management for the AI era. Powered by trillions of lines of code scans and a proprietary AI-generated remediation engine, the Veracode platform is trusted…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)",
-    "company": "Smartsheet",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-mobile-ios-remote-eligible-in-bulgaria",
-    "description": "Headquarters: -REMOTE, BULGARIA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creat…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Strategic Solutions Engineer, West",
-    "company": "Glean",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Customer Support",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/glean-strategic-solutions-engineer-west",
-    "description": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs,…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Manager, WFM CX Operations",
-    "company": "Coinbase",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Customer Support",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/coinbase-manager-wfm-cx-operations",
-    "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complac…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "AEM Front End Architect",
-    "company": "Bounteous",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "Full-Stack Programming",
-      "Contract"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/bounteous-aem-front-end-architect",
-    "description": "Headquarters: United States Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that mov…"
   },
   {
     "source": "weworkremotely",
@@ -362,20 +692,6 @@
     "posted_at": "2026-12-02",
     "url": "https://weworkremotely.com/remote-jobs/smartsheet-sr-software-engineer-ii-ai-experience-remote-eligible",
     "description": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Engineering Manager, Labs",
-    "company": "Anthropic",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Product",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/anthropic-engineering-manager-labs",
-    "description": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working…"
   },
   {
     "source": "remoteok",
@@ -510,20 +826,6 @@
     "description": "Headquarters: Remote - US: Select locations Role Description This past year, Dropbox took a major step in its evolution from file storage to action. We launched a new experience that brings AI-powered action directly to the files and context people already have—helping them move from finding and understanding information to getting work done. As a Lead Product Designer on Smarter Dropbox, you’ll…"
   },
   {
-    "source": "weworkremotely",
-    "title": "Senior Software Developer (R&D) - Canada",
-    "company": "Clover Health",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Front-End Programming",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-01",
-    "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-r-d-canada",
-    "description": "Headquarters: Remote - Canada At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&D organization operates with high autonomy, fast delivery cadence, and a bias toward AI-native development: empowered individuals own business outcomes, not tasks. We are looking for a Senior Software Engineer with expertise in full-stack engin…"
-  },
-  {
     "source": "remoteok",
     "title": "Senior District Manager",
     "company": "Snowflake",
@@ -641,364 +943,5 @@
     "posted_at": "2026-11-28",
     "url": "https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249",
     "description": "Company Description Build the AI that replaces search with conversation. AskOle is building something fundamentally different from todayâs ticket exchanges, online travel agencies, and search engines. Today, users do all the work. They search, filter, compare, open dozens of tabs, read reviews, check maps, compare hotels, look for restaurants, and try to figure out the best option. Weâre elim…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Senior Solution Engineer",
-    "company": "Snowflake",
-    "location": "UK Only",
-    "salary": "",
-    "tags": [
-      "product"
-    ],
-    "posted_at": "2026-11-28",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244",
-    "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego indivi…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Commercial Counsel - Germany",
-    "company": "ElevenLabs",
-    "location": "Europe",
-    "salary": "",
-    "tags": [
-      "other"
-    ],
-    "posted_at": "2026-11-28",
-    "url": "https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243",
-    "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreesse…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Talent Operations Specialist",
-    "company": "TRM Labs",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "exec"
-    ],
-    "posted_at": "2026-11-28",
-    "url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. Weâre looking for a Sen…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Logistics Analyst",
-    "company": "Vultr",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "other"
-    ],
-    "posted_at": "2026-11-28",
-    "url": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240",
-    "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage so…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Senior Software Engineer, Cloud Networking",
-    "company": "Vultr",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "devops"
-    ],
-    "posted_at": "2026-11-28",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
-    "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage so…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Lead Product Manager, Financial Institutions",
-    "company": "TRM Labs",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "product"
-    ],
-    "posted_at": "2026-11-28",
-    "url": "https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235",
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The Opportunity The futur…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
-    "company": "TRM Labs",
-    "location": "US Only",
-    "salary": "$85,770 - $168,333",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-11-28",
-    "url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233",
-    "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. About the role We're look…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Demo Specialist I",
-    "company": "HighLevel",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-11-27",
-    "url": "https://remoteOK.com/remote-jobs/remote-demo-specialist-i-highlevel-1138228",
-    "description": "About us HighLevel is an AI-powered business operating system that gives agencies, entrepreneurs and SMBs the infrastructure to build, automate and scale. Today, HighLevel supports SMBs across 150+ countries, fueling community-driven growth rooted in real customer outcomes. To date, businesses operating on HighLevel have generated over $7 billion in ecosystem value, demonstrating the impact of sh…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Subsidiary General Ledger Accountant",
-    "company": "Vultr",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-11-27",
-    "url": "https://remoteOK.com/remote-jobs/remote-subsidiary-general-ledger-accountant-vultr-1138214",
-    "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage so…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Founding Engineer",
-    "company": "3Y Health",
-    "location": "Canada Only",
-    "salary": "$150,000 - $200,000",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-11-27",
-    "url": "https://remoteOK.com/remote-jobs/remote-founding-engineer-3y-health-1138213",
-    "description": "About 3Y Health 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations team runs the back office for the clinics we partner with, including billing, insurance and compliance. We currently serve applied behavior anal…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Senior Software Engineer",
-    "company": "3Y Health",
-    "location": "Canada Only",
-    "salary": "$150,000 - $200,000",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-11-27",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-3y-health-1138212",
-    "description": "About 3Y Health 3Y Health is building the operating system for healthcare practices, an AI-native platform that helps clinicians start, run and grow their practice. We work as a managed services organization (MSO): along with the software, our operations team runs the back office for the clinics we partner with, including billing, insurance and compliance. We currently serve applied behavior anal…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Software Engineer - Backend",
-    "company": "Sardine",
-    "location": "Asia",
-    "salary": "$3,000,000 - $5,000,000",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-11-27",
-    "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
-    "description": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations. Sardineâs platform is strengthened by one of the fastest-growing fraud consortiums in the market, spanning more than 6 billion profiled device…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Manager, DC Commercial Diligence",
-    "company": "Vultr",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-11-27",
-    "url": "https://remoteOK.com/remote-jobs/remote-manager-dc-commercial-diligence-vultr-1138210",
-    "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage so…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Associate, External Resource Management",
-    "company": "Snowflake",
-    "location": "US Only",
-    "salary": "$75,000 - $98,700",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-11-27",
-    "url": "https://remoteOK.com/remote-jobs/remote-associate-external-resource-management-snowflake-1138208",
-    "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego indivi…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Senior Account Executive (US West)",
-    "company": "Coder Technologies Inc.",
-    "location": "US Only",
-    "salary": "$123,000 - $167,000",
-    "tags": [
-      "sales"
-    ],
-    "posted_at": "2026-11-27",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-account-executive-us-west-coder-technologies-inc-1138207",
-    "description": "Coder is looking for a Senior Account Executive to grow our diverse customer base. Youâll help bring Coderâs platform to some of the largest companies in the world, who are focused on executing AI-centric software development at scale. This role is about building trusted relationships, shaping deals, and making sure enterprise customers clearly see the value we deliver. Day to day, you will m…"
-  },
-  {
-    "source": "remoteok",
-    "title": "VP of Brand and Communications",
-    "company": "Oscilar",
-    "location": "US Only",
-    "salary": "$293,500 - $329,600",
-    "tags": [
-      "marketing"
-    ],
-    "posted_at": "2026-11-27",
-    "url": "https://remoteOK.com/remote-jobs/remote-vp-of-brand-and-communications-oscilar-1138205",
-    "description": "About Oscilar Oscilar is building the Agentic Risk Platformâ¢ for banks and fintechs , reimagining how financial institutions manage fraud, credit risk, compliance and onboarding in the AI era. Our platform brings decisioning, data and AI agents together in one system, so risk teams can make better decisions in real time and automate increasingly complex work. Agent Hub gives them 30+ specialize…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Partner Sales Manager - EMEA Central (Eastern Europe)",
-    "company": "Snowflake",
-    "location": "Europe",
-    "salary": "",
-    "tags": [
-      "sales"
-    ],
-    "posted_at": "2026-11-26",
-    "url": "https://remoteOK.com/remote-jobs/remote-partner-sales-manager-emea-central-eastern-europe-snowflake-1138198",
-    "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego indivi…"
-  },
-  {
-    "source": "remoteok",
-    "title": "District Manager, Majors Financial Services",
-    "company": "Snowflake",
-    "location": "US Only",
-    "salary": "$190,000 - $249,375",
-    "tags": [
-      "sales"
-    ],
-    "posted_at": "2026-11-26",
-    "url": "https://remoteOK.com/remote-jobs/remote-district-manager-majors-financial-services-snowflake-1138196",
-    "description": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You donât just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego indivi…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Director, Demand Generation",
-    "company": "ClickUp",
-    "location": "US Only",
-    "salary": "$235,000 - $302,000",
-    "tags": [
-      "marketing"
-    ],
-    "posted_at": "2026-11-26",
-    "url": "https://remoteOK.com/remote-jobs/remote-director-demand-generation-clickup-1138192",
-    "description": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and help redefine what's possible. ð The role Own ClickUpâs $…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Senior Service Delivery Manager",
-    "company": "Vultr",
-    "location": "US Only",
-    "salary": "$150,000 - $160,000",
-    "tags": [
-      "customer support"
-    ],
-    "posted_at": "2026-11-26",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-service-delivery-manager-vultr-1138191",
-    "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage so…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Service Delivery Manager",
-    "company": "Vultr",
-    "location": "US Only",
-    "salary": "$135,000 - $150,000",
-    "tags": [
-      "customer support"
-    ],
-    "posted_at": "2026-11-26",
-    "url": "https://remoteOK.com/remote-jobs/remote-service-delivery-manager-vultr-1138190",
-    "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage so…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Customer Success Manager",
-    "company": "Outmarket AI",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "customer support"
-    ],
-    "posted_at": "2026-11-26",
-    "url": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-outmarket-ai-1138189",
-    "description": "About Outmarket Outmarket is an AI-powered platform purpose-built for commercial insurance agencies. We help brokers, MGAs, and carriers extract insights, automate workflows, and move faster by turning unstructured data into action. Our customer base is growing quickly, and we're looking for a Customer Success Manager with commercial insurance experience to help us scale. This person will be a st…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Support Operations Lead",
-    "company": "Zip",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "customer support"
-    ],
-    "posted_at": "2026-11-26",
-    "url": "https://remoteOK.com/remote-jobs/remote-support-operations-lead-zip-1138188",
-    "description": "About Zip Zip is the AI platform for enterprise procurement â built for humans and agents working together. By orchestrating procurement across teams, tools, and suppliers with the help of AI agents, companies can secure the resources they need to innovate faster than ever before. The worldâs most influential enterprises trust Zip, including T-Mobile, OpenAI, AMD, Mars, Dollar Tree, and more.…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Customer Service Representative",
-    "company": "Vultr",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "customer support"
-    ],
-    "posted_at": "2026-11-26",
-    "url": "https://remoteOK.com/remote-jobs/remote-customer-service-representative-vultr-1138186",
-    "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage so…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Staff Compliance Engineer",
-    "company": "LiveKit",
-    "location": "US Only",
-    "salary": "$230,000 - $275,000",
-    "tags": [
-      "customer support"
-    ],
-    "posted_at": "2026-11-26",
-    "url": "https://remoteOK.com/remote-jobs/remote-staff-compliance-engineer-livekit-1138183",
-    "description": "About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectively facilitating billions of calls each year. Â A…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "GTM AI Engineer",
-    "company": "LaunchDarkly",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Back-End Programming",
-      "Full-Time"
-    ],
-    "posted_at": "2026-11-26",
-    "url": "https://weworkremotely.com/remote-jobs/launchdarkly-gtm-ai-engineer",
-    "description": "Headquarters: Remote - US About the Job: LaunchDarkly helps engineering teams ship software faster and more safely through feature management, experimentation, and AI delivery tooling. As a GTM AI Engineer, you will design, build, and operate the AI-powered systems that make our sales, marketing, customer success, and partnerships teams more effective. You will sit at the intersection of engineer…"
-  },
-  {
-    "source": "remotive",
-    "title": "Content Reviewer - United States",
-    "company": "TELUS Digital",
-    "location": "USA",
-    "salary": "$14/hour",
-    "tags": [
-      "All Others",
-      "android",
-      "ios",
-      "social media",
-      "teaching",
-      "AI/ML",
-      "research",
-      "responsive"
-    ],
-    "posted_at": "2026-11-19",
-    "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
-    "description": "Every search represents someone seeking reliable information. They depend on search results being accurate, trustworthy, and relevant to their local context. But search engines only learn to return trustworthy information if human evaluators with deep research expertise and cultural knowledge verify and correct them. Your linguistic precision, fact-checking rigor, and understanding of how your cu…"
   }
 ]
