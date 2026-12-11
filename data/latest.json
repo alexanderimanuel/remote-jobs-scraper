@@ -1,17 +1,182 @@
 [
   {
+    "source": "remoteok",
+    "title": "Senior Product Marketing Manager",
+    "company": "Coder Technologies Inc.",
+    "location": "US Only",
+    "salary": "$146,000 - $219,000",
+    "tags": [
+      "marketing"
+    ],
+    "posted_at": "2026-12-10",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853",
+    "description": "The role Enterprises are under pressure to put AI coding agents to work across every team. Their security and platform leaders are under just as much pressure to keep code, data, and models under control. Coder lets them do both. We're hiring a Senior Product Marketing Manager to shape and tell that story: who we're for, why Coder wins, and how it lands in the field. If you like defining the work…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Design Engineer",
+    "company": "Coder Technologies Inc.",
+    "location": "US Only",
+    "salary": "$165,000 - $178,000",
+    "tags": [
+      "design"
+    ],
+    "posted_at": "2026-12-10",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
+    "description": "What you'll do here Make our design system legible to AI: tokens, component docs and context that agents actually use Build and maintain the skills, rules and context files that make agent-written UI follow that system by default Enable designers and engineers to ship simple UI changes on their own, with no other human in the loop without compromising quality Review AI-generated frontend code cri…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Real Estate & Property Law Specialist",
+    "company": "Turing Enterprise Inc.",
+    "location": "Worldwide",
+    "salary": "",
+    "tags": [
+      "education",
+      "finance",
+      "legal",
+      "non tech"
+    ],
+    "posted_at": "2026-12-10",
+    "url": "https://remoteOK.com/remote-jobs/remote-real-estate-property-law-specialist-turing-enterprise-inc-1138846",
+    "description": "About Turing: Based in San Francisco, California, Turing is the worldâs leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research with high-quality data, advanced training pipelines, plus top AI researchers who specialize in coding, reasoning, STEM,…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Security AI Solutions Engineer",
+    "company": "The Nielsen Company",
+    "location": "US Only",
+    "salary": "$95,150 - $158,510",
+    "tags": [
+      "devops"
+    ],
+    "posted_at": "2026-12-10",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
+    "description": "Company Description At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary results. Our talented, global workforce is dedicated to capturing audience engagement with content - wherever and whenever itâs consumed. Together, we are proudly rooted in our deep legacy as we stand…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Sales Development Representative | NYC or Boston | Remote",
+    "company": "Grafana Labs",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-10",
+    "url": "https://remoteOK.com/remote-jobs/remote-sales-development-representative-nyc-or-boston-remote-grafana-labs-1138836",
+    "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their ag…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Marketing Lead - US",
+    "company": "Airalo",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "marketing"
+    ],
+    "posted_at": "2026-12-10",
+    "url": "https://remoteOK.com/remote-jobs/remote-marketing-lead-us-airalo-1138827",
+    "description": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, building a product used by travelers every day. We've grown quickly, but we've wo…"
+  },
+  {
     "source": "weworkremotely",
-    "title": "Principal Security Engineer (Cloud & Application Security)",
-    "company": "Netomi",
-    "location": "Canada Only",
+    "title": "Internal Developer Experience Engineer",
+    "company": "ElevenLabs",
+    "location": "UK Only",
+    "salary": "",
+    "tags": [
+      "Full-Stack Programming",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-10",
+    "url": "https://weworkremotely.com/remote-jobs/elevenlabs-internal-developer-experience-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters: London About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Product Security Engineer",
+    "company": "Level AI",
+    "location": "Asia Only",
     "salary": "",
     "tags": [
       "DevOps and Sysadmin",
       "Full-Time"
     ],
     "posted_at": "2026-12-10",
-    "url": "https://weworkremotely.com/remote-jobs/netomi-principal-security-engineer-cloud-application-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: Toronto , Canada About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform delivers the fastest time to market, lowest total cost of ownership, and simple, scalabl…"
+    "url": "https://weworkremotely.com/remote-jobs/level-ai-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "description": "Headquarters: India, Remote Level AI was founded in 2019 and is a Series C startup headquartered in Mountain View, California. Level AI revolutionizes customer engagement by transforming contact centers into strategic assets. Our AI-native platform leverages advanced technologies such as Large Language Models to extract deep insights from customer interactions. By providing actionable intelligenc…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Information Security Engineer",
+    "company": "Level AI",
+    "location": "Asia Only",
+    "salary": "",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-10",
+    "url": "https://weworkremotely.com/remote-jobs/level-ai-information-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "description": "Headquarters: India, Remote Level AI was founded in 2019 and is a Series C startup headquartered in Mountain View, California. Level AI revolutionizes customer engagement by transforming contact centers into strategic assets. Our AI-native platform leverages advanced technologies such as Large Language Models to extract deep insights from customer interactions. By providing actionable intelligenc…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "AI Staff Application Security Engineer | Sweden | Remote",
+    "company": "Grafana Labs",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-10",
+    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-sweden-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "description": "Headquarters: Sweden (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "AI Staff Application Security Engineer | Spain | Remote",
+    "company": "Grafana Labs",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-10",
+    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "description": "Headquarters: Spain (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to A…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Senior Program Manager, Talent Acquisition Strategy",
+    "company": "Dropbox",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-10",
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-program-manager-talent-acquisition-strategy?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "description": "Headquarters: Remote - US: Select locations Role Description Dropbox is rethinking how we hire as AI changes the work people do and how they demonstrate their capabilities. We’re looking for a Senior Program Manager to own the strategy, roadmap, and delivery for hiring manager, interviewer, and Bar Raiser e xcellence and experience. Reporting directly to the Director of Talent Acquisition Strateg…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Technical Implementation Specialist, Air-Gapped Solutions",
+    "company": "Keeper Security",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-10",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-technical-implementation-specialist-air-gapped-solutions?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "description": "Headquarters: Remote, US Description Keeper Security is hiring an experienced Technical Implementation Specialist, Air-Gapped Solutions to join our B2B Support organization and lead technical deployments within customer-managed, on-premises and air-gapped environments. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the C…"
   },
   {
     "source": "weworkremotely",
@@ -28,18 +193,56 @@
     "description": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secur…"
   },
   {
-    "source": "weworkremotely",
-    "title": "Driver Support Specialist",
-    "company": "Spotter",
-    "location": "USA Only",
+    "source": "remoteok",
+    "title": "Product Solutions Engineer",
+    "company": "Oscilar",
+    "location": "Latin America",
+    "salary": "$481,300 - $574,300",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-09",
+    "url": "https://remoteOK.com/remote-jobs/remote-product-solutions-engineer-oscilar-1138825",
+    "description": "Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioningâ¢ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power of AI. If you're passionate about solving complex problems and making the internet safer for everyone, this is your place . Â Why join us: Mission-dr…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Business Development Representative (Remote, United States EST/CST)",
+    "company": "M-Files",
+    "location": "US Only",
     "salary": "",
     "tags": [
-      "Customer Support",
-      "Full-Time"
+      "marketing"
     ],
-    "posted_at": "2026-12-10",
-    "url": "https://weworkremotely.com/remote-jobs/spotter-driver-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "description": "Headquarters: United States URL: https://careers.spotter.ai We are seeking a dedicated and reliable Driver Support Specialist to join our team. The ideal candidate will have immaculate English and the propensity to go above and beyond to provide excellent customer service. This position requires availability 24/7, with primary business hours aligned with Chicago time. Key Responsibilities: Provid…"
+    "posted_at": "2026-12-09",
+    "url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824",
+    "description": "APPLICATION DEADLINE:Â We encourage you to apply soon if interested, this role will be taken offline based on applicant volume. Who we are: M-Files is the leading platform for knowledge work automation. With the M-Files platform, knowledge workers can find information faster, work smarter, and achieve more. M-Files features an innovative metadata-driven architecture, embedded workflow engine, and…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Detection Engineer",
+    "company": "Graylog",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-09",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-detection-engineer-graylog-1138820",
+    "description": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform brings together scalable log management, real-time visibility, and explainable AI that supports analysts with clear insights instead of black-box guesses. It helps teams zero in on real…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Product Engineer",
+    "company": "Shortcut",
+    "location": "US Only",
+    "salary": "$150,000 - $195,000",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-09",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-product-engineer-shortcut-1138819",
+    "description": "Senior Product Engineer RemoteÂ Â·Â Full-time About Shortcut Shortcut is the project management platform engineering teams actually like using. It's fast, opinionated, and free of the admin sprawl that slows other tools down. And with Korey , our AI agent, a rough idea becomes a dev-ready spec in seconds. Korey breaks the work into tasks, keeps an eye on project health, and coordinates work with…"
   },
   {
     "source": "remoteok",
@@ -191,62 +394,6 @@
   },
   {
     "source": "weworkremotely",
-    "title": "Payroll Analyst",
-    "company": "Docker",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-09",
-    "url": "https://weworkremotely.com/remote-jobs/docker-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: United States About Docker Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, Docker extends that same trust to the AI era. Docker Hardened Images form the foundation agentic code is built…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Staff / Senior Data Center Security Engineer",
-    "company": "Anthropic",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-09",
-    "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: Remote-Friendly (Travel Required) | San Francisco, CA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI sy…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Staff+ Application Security Engineer",
-    "company": "Anthropic",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-09",
-    "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Technical Support Specialist II (12 month FTC)",
-    "company": "Smartsheet",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Customer Support",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-09",
-    "url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "description": "Headquarters: -REMOTE, AU- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity,…"
-  },
-  {
-    "source": "weworkremotely",
     "title": "Senior Software Engineer, Lifecycle",
     "company": "Upstart",
     "location": "Anywhere in the World",
@@ -374,19 +521,6 @@
   },
   {
     "source": "remoteok",
-    "title": "Senior Solutions Engineer, Acquisition | West Coast | Remote",
-    "company": "Grafana Labs",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-12-08",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-solutions-engineer-acquisition-west-coast-remote-grafana-labs-1138739",
-    "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their ag…"
-  },
-  {
-    "source": "remoteok",
     "title": "Senior Program Manager, Enterprise Technology & AI",
     "company": "GitLab",
     "location": "US Only",
@@ -410,19 +544,6 @@
     "posted_at": "2026-12-08",
     "url": "https://remoteOK.com/remote-jobs/remote-regional-partner-manager-reseller-amer-lastpass-1138737",
     "description": "About LastPass LastPass delivers Secure Access Essentials, helping individuals and organizations manage and protect access to AI, applications, and credentials straight from the browser. Trusted by more than 100,000 businesses and millions of users worldwide, LastPass blends strong security with everyday simplicity. From discovering unapproved AI and applications to reducing login friction and se…"
-  },
-  {
-    "source": "remoteok",
-    "title": "System Engineering Manager, Commercial",
-    "company": "Everpure",
-    "location": "Europe",
-    "salary": "",
-    "tags": [
-      "sales"
-    ],
-    "posted_at": "2026-12-08",
-    "url": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-commercial-everpure-1138736",
-    "description": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwor…"
   },
   {
     "source": "remoteok",
@@ -458,34 +579,6 @@
     "posted_at": "2026-12-08",
     "url": "https://weworkremotely.com/remote-jobs/cvedia-marketing-manager-remote-full-time?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
     "description": "Headquarters: Warsaw, Poland URL: https://www.cvedia.com/ Hi, we're CVEDIA We build AI video analytics that help organizations keep people and places safer and run more efficiently. We work with system integrators, distributors, and VMS partners like Milestone, Nx Witness, and Genetec to bring our software and AI appliances to market. The product moves fast, and so does the team. What we don't ha…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Senior Product Manager, Data Product & Integrations",
-    "company": "TRM Labs",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "Product",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-08",
-    "url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-product-manager-data-product-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "description": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secur…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Senior Backend Engineer - Databases - Analytics | Canada | Remote",
-    "company": "Grafana Labs",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Back-End Programming",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-08",
-    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-canada-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "description": "Headquarters: Canada (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to…"
   },
   {
     "source": "remoteok",
@@ -553,45 +646,6 @@
     "description": "Are you passionate about using the power of communication data to build intelligent, intuitive AI experiences? Do you thrive on owning a product area â from discovering what customers need to shipping it with your engineering team? If so, Intermediaâs AI & Data Product Management team is seeking a hands-on Product Manager to help deliver the next generation of AI-powered capabilities across o…"
   },
   {
-    "source": "remoteok",
-    "title": "Sr. Product Manager - AI Builder",
-    "company": "Intermedia",
-    "location": "Europe",
-    "salary": "",
-    "tags": [
-      "product"
-    ],
-    "posted_at": "2026-12-07",
-    "url": "https://remoteOK.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703",
-    "description": "Are you passionate about using the power of communication data to build intelligent, intuitive AI experiences? Do you thrive on owning a product area â from discovering what customers need to shipping it with your engineering team? If so, Intermediaâs AI & Data Product Management team is seeking a hands-on Product Manager to help deliver the next generation of AI-powered capabilities across o…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
-    "company": "Grafana Labs",
-    "location": "Europe",
-    "salary": "",
-    "tags": [
-      "devops"
-    ],
-    "posted_at": "2026-12-07",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
-    "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their ag…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
-    "company": "Grafana Labs",
-    "location": "Europe",
-    "salary": "",
-    "tags": [
-      "devops"
-    ],
-    "posted_at": "2026-12-07",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
-    "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their ag…"
-  },
-  {
     "source": "weworkremotely",
     "title": "AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)",
     "company": "Lunavia",
@@ -606,39 +660,6 @@
     "description": "Headquarters: 1111B S Governors Ave, #80212 Dover, DE 19904, United States URL: http://mylunavia.com $2,500 to $3,000 USD/month base + % of ad spend + uncapped bonuses. Full-time, remote. One AI drama hits $100K in ad spend. The editor who made it gets $4,250 in bonuses , on top of base and their percentage of ad spend. That's a real bonus we're running this quarter. If you make videos we can sca…"
   },
   {
-    "source": "remoteok",
-    "title": "Senior Security Engineer AI and Cloud",
-    "company": "SimSpace Corporation",
-    "location": "Worldwide",
-    "salary": "$110,000 - $170,000",
-    "tags": [
-      "infosec",
-      "design",
-      "sys admin",
-      "technical",
-      "customer support",
-      "dev",
-      "testing",
-      "marketing",
-      "exec",
-      "analyst",
-      "finance",
-      "cloud",
-      "git",
-      "api",
-      "senior",
-      "ops",
-      "legal",
-      "sales",
-      "medical",
-      "engineer",
-      "digital nomad"
-    ],
-    "posted_at": "2026-12-06",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
-    "description": "The weaponization of AI is driving a paradigm shift in the cyber security industry from proactive to preemptive security: clients must now invest more intelligence and effort in understanding their vulnerabilities before their adversaries do (Open AI). The only way to achieve this is to simulate future attack scenarios at scale, and to run them in high fidelity digital replicas of production envi…"
-  },
-  {
     "source": "weworkremotely",
     "title": "Principal Software Engineer (Applied AI)",
     "company": "ZoomInfo Technologies LLC",
@@ -651,34 +672,6 @@
     "posted_at": "2026-12-05",
     "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-software-engineer-applied-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
     "description": "Headquarters: Remote-US-WA ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast. You’ll set the technical dir…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Forward Deployed Engineer",
-    "company": "Databricks",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Front-End Programming",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-04",
-    "url": "https://weworkremotely.com/remote-jobs/databricks-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-    "description": "Headquarters: Remote - Brazil; Sao Paulo, Brazil CSQ128R152 About the Team The Forward Deployed Engineering (FDE) team is a highly specialized, customer-facing software engineering team at Databricks. We work with Databricks most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions. This team is the right fit for you if you love working side-by-side wi…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Senior Software Engineer (R&D)",
-    "company": "Clover Health",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Front-End Programming",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-02",
-    "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-r-d?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-    "description": "Headquarters: Remote - USA At Clover, we are transforming healthcare by building systems that improve real-world health outcomes for our members. Our R&D organization operates with high autonomy, fast delivery cadence, and a bias toward AI-native development: empowered individuals own business outcomes, not tasks. We are looking for a Senior Software Engineer with expertise in full-stack engineer…"
   },
   {
     "source": "weworkremotely",
