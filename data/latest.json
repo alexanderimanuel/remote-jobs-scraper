@@ -1,6 +1,184 @@
 [
   {
     "source": "weworkremotely",
+    "title": "Technical Support Engineer (Laravel/PHP)",
+    "company": "FansAPI",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Customer Support",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-15",
+    "url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "description": "Headquarters: Tallinn, Estonia URL: https://fansapi.com Contractor (B2B), remote. Europe or the Americas preferred. We mainly need coverage of US time zones. You're a developer who likes helping customers of every technical level, from senior developers to people building their first integration with AI coding tools. Our AI handles most of our support. You'll support our customers at L1 and L2 fo…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "RICE Object Developer/Oracle Database Administrator (System Programmer)",
+    "company": "The Copper River Family of Companies",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "Full-Stack Programming",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-15",
+    "url": "https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters: Dayton, Ohio Job Description Job Description Coho Technology Solutions is seeking a highly skilled RICE Object Developer / Oracle Database Administrator (DBA ) to support the maintenance, sustainment, enhancement, and database administration of the Commercial Asset Visibility Air Force (CAV AF) system. This position combines Oracle application development and database administration…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Residential Mortgage Loan Underwriter (Contract)",
+    "company": "JazzX AI",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "Management and Finance",
+      "Part-Time"
+    ],
+    "posted_at": "2026-12-15",
+    "url": "https://weworkremotely.com/remote-jobs/jazzx-ai-residential-mortgage-loan-underwriter-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "description": "Headquarters: Los Altos, California Job Description Job Description About JazzX AI: Vision: Enterprises operating on institutional intelligence—governed, self-improving, and scalable beyond individual expertise. JazzX AI is defining the future of enterprise work—by building AI-native digital workers that actually get the job done. We believe enterprises don't scale expertise—they lose it. Knowled…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Account Executive, Supplier Network - 11996",
+    "company": "Coupa",
+    "location": "US Only",
+    "salary": "$100,000 - $113,333",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-14",
+    "url": "https://remoteOK.com/remote-jobs/remote-account-executive-supplier-network-11996-coupa-1138949",
+    "description": "Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a global network of 10M+ buyers and suppliers. We empower you with the ability to predict, prescribe, and automate smarter, more profitable business decisions to im…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Marketing QA Specialist",
+    "company": "ONE",
+    "location": "US Only",
+    "salary": "$130,000 - $150,000",
+    "tags": [
+      "product"
+    ],
+    "posted_at": "2026-12-14",
+    "url": "https://remoteOK.com/remote-jobs/remote-marketing-qa-specialist-one-1138946",
+    "description": "About OnePay OnePay is the consumer fintech trusted by millions of Americans to make money better. Our financial system is broken. High fees, low rates, and too few ways to actually grow your money. Weâre fixing it. And weâre moving fast. Weâre an all-in-one financial services platform that brings together banking, high-yield savings, credit cards, point-of-sale lending, investing, and cryp…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Business Development - Alliances",
+    "company": "Kyndryl",
+    "location": "North America",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-14",
+    "url": "https://remoteOK.com/remote-jobs/remote-business-development-alliances-kyndryl-1138945",
+    "description": "Who We Are At Kyndryl, we run and reimagine the mission-critical technology systems that drive advantage for the worldâs leading businesses.Â We are at the heart of progress; with proven expertise and a continuous flow of AI-powered insight, enabling smarter decisions, faster innovation, and a lasting competitive edge. For our peopleâKyndrylsâthat means doing purposeful work that powers hum…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Manager, Channel Sales - United Kingdom",
+    "company": "JumpCloud",
+    "location": "UK Only",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-14",
+    "url": "https://remoteOK.com/remote-jobs/remote-manager-channel-sales-united-kingdom-jumpcloud-1138943",
+    "description": "All roles at JumpCloudÂ® are Remote unless otherwise specified in the Job Description. About JumpCloudÂ® JumpCloudÂ® is the AI-powered unified IT management platform designed to secure the modern workforce. By consolidating identity, device, and access management, JumpCloud provides intelligent, secure IT that scales from human users to autonomous AI agents. We help organizations around the globe…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Ontologist [gn] | Actian Ontology Lab",
+    "company": "actian",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-14",
+    "url": "https://remoteOK.com/remote-jobs/remote-ontologist-gn-actian-ontology-lab-actian-1138922",
+    "description": "Engineer the ontology that gives AI agents the context to work on enterprise data. Actian is starting something new: the Ontology Lab. We are looking for ontologists who want to prove that formal knowledge modelling and AI belong together, and who have the craft to make it work in real customer environments. Â The problem we solve Â Enterprise AI fails when it does not understand the business. A…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Customer Success Account Manager",
+    "company": "Adobe",
+    "location": "Asia",
+    "salary": "",
+    "tags": [
+      "customer support"
+    ],
+    "posted_at": "2026-12-14",
+    "url": "https://remoteOK.com/remote-jobs/remote-customer-success-account-manager-adobe-1138918",
+    "description": "Adobe At Adobe, weâre on a mission to change the world through digital experiences - now powered by an AI-first approach. We enable everyone, from individual creators to global enterprises, with the tools to create, collaborate, and deliver exceptional digital content with speed, intelligence, and scale. Â From industry-leading creative solutions to productivity platforms like Acrobat and Acrob…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Enrollment Outreach Coordinator",
+    "company": "Medsien",
+    "location": "United States",
+    "salary": "",
+    "tags": [
+      "coordinator",
+      "exec",
+      "ops",
+      "sales",
+      "medical"
+    ],
+    "posted_at": "2026-12-14",
+    "url": "https://remoteOK.com/remote-jobs/remote-enrollment-outreach-coordinator-medsien-1138917",
+    "description": "Outreach Coordinator Location: Remote (U.S.) Type: 1099 contractor About Medsien Medsien is transforming how healthcare is delivered beyond the hospital walls. We are the leading provider of scalable Remote Care Management solutions, blending innovative technology with compassionate human connection. Through our hybrid approachâcombining certified care partners with AI-powered dashboards, seaml…"
+  },
+  {
+    "source": "remoteok",
+    "title": "AI Software Engineer",
+    "company": "Ensono",
+    "location": "Europe",
+    "salary": "",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-14",
+    "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
+    "description": "At Ensono, our purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things! We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed service provider with cross-platform certifications, Ensono empowers our clients to keep up with continuous change and embrace innovation. Â De…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Project Manager",
+    "company": "Rootstock Software",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "Customer Support",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-14",
+    "url": "https://weworkremotely.com/remote-jobs/rootstock-software-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "description": "Headquarters: Remote About Rootstock Rootstock Software builds Cloud ERP for manufacturers, distributors, and supply chain teams, native to the Salesforce Platform. Our customers run inventory, production, and supply chain operations on Rootstock, and we are investing heavily in AI across the product and our go-to-market. The Role We are looking for a Project Manager (PM) who will ensure our cust…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Enterprise Security Engineer",
+    "company": "TRM Labs",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-14",
+    "url": "https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "description": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secur…"
+  },
+  {
+    "source": "weworkremotely",
     "title": "Customer Success Manager - Digital- BRASILIA",
     "company": "Salesforce",
     "location": "Latin America Only",
@@ -14,20 +192,6 @@
     "description": "Headquarters: Brazil - Remote To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Customer Success Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzw…"
   },
   {
-    "source": "weworkremotely",
-    "title": "AI Technical Escalation Manager",
-    "company": "Thomson Reuters",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "Customer Support",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-14",
-    "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-ai-technical-escalation-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "description": "Headquarters: United States of America, Eagan, Minnesota Job Description Thomson Reuters is seeking an AI Technical Escalation Manager to help ensure exceptional customer experiences with our industry-leading legal technology solutions, including CoCounsel Legal, Westlaw, and Practical Law. In this highly visible, customer-facing role, you will lead the coordination of complex, high-impact produc…"
-  },
-  {
     "source": "remoteok",
     "title": "Senior IT Systems Engineer",
     "company": "Pantheon Systems, Inc",
@@ -39,34 +203,6 @@
     "posted_at": "2026-12-13",
     "url": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904",
     "description": "About Pantheon Pantheon brings together exceptional builders who take ownership, drive meaningful impact, and shape whatâs next for the web. We help professionals create, run, and evolve the sites that matter across teams and frameworks through our WebOps operating model. Our governed platform is built for AI-era speed and productivity, helping teams move fast and stay in control. We power more…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Software Engineer, Developer Platform",
-    "company": "Upstart",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-13",
-    "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-developer-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Software Engineer, Delivery",
-    "company": "Upstart",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-13",
-    "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with…"
   },
   {
     "source": "weworkremotely",
@@ -111,20 +247,6 @@
     "description": "Headquarters: Remote - US: Select locations Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of our Corporate IT Productivity & Collaboration organization, you'll take a leading role in evolving Confluence Cloud into a well-structured, trusted and AI-ready enterprise knowledge platform. This is mo…"
   },
   {
-    "source": "weworkremotely",
-    "title": "Staff+ Software Engineer, Deployment",
-    "company": "Anthropic",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-13",
-    "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working…"
-  },
-  {
     "source": "remoteok",
     "title": "National Partner Manager - Managed Services Providers (Northeast )",
     "company": "Everpure",
@@ -150,20 +272,6 @@
     "posted_at": "2026-12-12",
     "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
     "description": "Headquarters: Maryland Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Product Designer, Growth",
-    "company": "Anthropic",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Design",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-12",
-    "url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-    "description": "Headquarters: New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business lead…"
   },
   {
     "source": "weworkremotely",
@@ -319,6 +427,20 @@
     ],
     "posted_at": "2026-12-11",
     "url": "https://weworkremotely.com/remote-jobs/coinbase-screening-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+    "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complac…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Sales Enablement Manager",
+    "company": "Coinbase",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-11",
+    "url": "https://weworkremotely.com/remote-jobs/coinbase-sales-enablement-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complac…"
   },
   {
@@ -571,76 +693,6 @@
     "posted_at": "2026-12-09",
     "url": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
     "description": "About Onit:Â We're redefining the future of legal operations through the power of AI. Our cutting-edge platform streamlines enterprise legal management, matter management, spend management and contract lifecycle processes, transforming manual workflows into intelligent, automated solutions. Weâre a team of innovators using AI at the core to help legal departments become faster, smarter, and mor…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Compliance Analyst Licensing & Records",
-    "company": "Vega",
-    "location": "Atlanta",
-    "salary": "",
-    "tags": [
-      "analyst",
-      "marketing",
-      "education",
-      "admin",
-      "exec",
-      "legal"
-    ],
-    "posted_at": "2026-12-09",
-    "url": "https://remoteOK.com/remote-jobs/remote-compliance-analyst-licensing-records-vega-1138788",
-    "description": "About Vega The $250B insurance claims industry runs on fax machines, phone tag, and adjusters buried in paperwork. Cycle times stretch for months. Data is locked in legacy systems. And the workforce is aging out faster than it's being replaced. Vega is the premier AI-native Claims Third Party Administrator built to reimagine that entire stack from the ground up. Our team is equal parts experience…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Head of Design Growth",
-    "company": "Owner.com",
-    "location": "San Francisco",
-    "salary": "",
-    "tags": [
-      "design",
-      "marketing",
-      "ios",
-      "sys admin",
-      "infosec",
-      "recruiter",
-      "dev",
-      "finance",
-      "mobile",
-      "exec",
-      "android",
-      "sales",
-      "shopify",
-      "digital nomad"
-    ],
-    "posted_at": "2026-12-09",
-    "url": "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785",
-    "description": "About Owner Owner is the AI-native system local business owners use to succeed, starting with restaurants. Weâre building the system that replaces the many tools owners use to run their business. It powers everything from the restaurantâs website, online ordering, CRM, POS, and more. Product philosophy Most small business software makes owners do the work to get what they want: sales growth a…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Production Manager (English Speaking)",
-    "company": "ElevenLabs",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "exec"
-    ],
-    "posted_at": "2026-12-08",
-    "url": "https://remoteOK.com/remote-jobs/remote-production-manager-english-speaking-elevenlabs-1138777",
-    "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreesse…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Content Operations - Audiobooks",
-    "company": "ElevenLabs",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "marketing"
-    ],
-    "posted_at": "2026-12-08",
-    "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
-    "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreesse…"
   },
   {
     "source": "weworkremotely",
