@@ -1,6 +1,100 @@
 [
   {
     "source": "remoteok",
+    "title": "Territory Account Executive - Indianapolis, Ohio Valley",
+    "company": "Saviynt",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-17",
+    "url": "https://remoteOK.com/remote-jobs/remote-territory-account-executive-indianapolis-ohio-valley-saviynt-1139066",
+    "description": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce compliance costs. Built for the AI age, Saviynt is today helping organizations safely accelerate their deployment and usage of AI. Saviynt is…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend + Uncapped Bonuses",
+    "company": "Lunavia",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Sales and Marketing",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-17",
+    "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "description": "Headquarters: 1111B S Governors Ave, #80212 Dover, DE 19904, United States URL: http://mylunavia.com AI Short Dramas | Direct Response Scripts | Meta Ads | Full-Time or Part-Time For every $1M your ads spend, you earn $10,000 to $30,000. AI dramas are where we're putting our spend, and we want the strategists who write the best ones. You start at 1% of the ad spend behind your ads. Hit your bonus…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Senior IT Support Engineer",
+    "company": "Canary Technologies",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "Customer Support",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-17",
+    "url": "https://weworkremotely.com/remote-jobs/canary-technologies-senior-it-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "description": "Headquarters: United States About Us Think about your last hotel stay. Did you skip the front desk line with mobile check-in? Message the staff for extra pillows? Order a late-night snack with a tap on your phone? Then you’ve likely run into Canary in the wild. Canary Technologies is the leading agentic AI platform for hotel and guest management, powering the digital infrastructure for more than…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Senior Marketing Designer",
+    "company": "Salesforce",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "Customer Support",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-17",
+    "url": "https://weworkremotely.com/remote-jobs/salesforce-senior-marketing-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "description": "Headquarters: California - Remote To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Marketing & Communications Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Business Development Manager - DSX",
+    "company": "NVIDIA",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-16",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-business-development-manager-dsx-nvidia-1139061",
+    "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by pioneering technology and amazing people. Today, weâre at the forefront of AIÂ and defining the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the wo…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Manager, Solutions Architecture - FSI Solution Architect Manager",
+    "company": "NVIDIA",
+    "location": "UK Only",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-16",
+    "url": "https://remoteOK.com/remote-jobs/remote-manager-solutions-architecture-fsi-solution-architect-manager-nvidia-1139053",
+    "description": "NVIDIA supports financial institutions by providing AI-driven solutions across investment processes, payments, portfolio management, and other activities. Using advanced AI technology, NVIDIA enables financial firms to strategically leverage the power of computing in their daily business, decision-making, analytics, and services. We are looking for a people-focused technical leader to manage our…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Corporate Account Executive (Remote, NZD)",
+    "company": "CrowdStrike",
+    "location": "Oceania",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-16",
+    "url": "https://remoteOK.com/remote-jobs/remote-corporate-account-executive-remote-nzd-crowdstrike-1139044",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
+  },
+  {
+    "source": "remoteok",
     "title": "Creative Strategy Manager",
     "company": "PerformYard",
     "location": "US Only",
@@ -590,54 +684,6 @@
     "description": "Company Description Engineering the AI-powered enterprise. With AI and cloud-native solutions, BETSOL accelerates cloud transformation for enterprises across 17+ countries. BETSOL holds several engineering patents, and is recognized with industry awards. BETSOL maintains a net promoter score that is 2x the industry average. BETSOLâs open source backup and recovery product line, Zmanda (Zmanda.c…"
   },
   {
-    "source": "remoteok",
-    "title": "Shipping Receiving and Inventory Clerks",
-    "company": "Turing Enterprise Inc.",
-    "location": "Worldwide",
-    "salary": "",
-    "tags": [
-      "design",
-      "education",
-      "coordinator",
-      "testing",
-      "web dev",
-      "exec",
-      "ops",
-      "full time",
-      "digital nomad"
-    ],
-    "posted_at": "2026-12-11",
-    "url": "https://remoteOK.com/remote-jobs/remote-shipping-receiving-and-inventory-clerks-turing-enterprise-inc-1138875",
-    "description": "Turing is looking for candidates with strong experience in logistics, manufacturing, and inventory management, particularly at the level expected for shipping or inventory clerks managing warehouse operations, materials handling, or production logistics in manufacturing environments. Role Overview: In this role, you will contribute to projects that help evaluate and enhance AI systems using your…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Partner Solutions Architect, Public Sector",
-    "company": "Everpure",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "sales"
-    ],
-    "posted_at": "2026-12-11",
-    "url": "https://remoteOK.com/remote-jobs/remote-partner-solutions-architect-public-sector-everpure-1138859",
-    "description": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwor…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "AI Staff Application Security Engineer | UK | Remote",
-    "company": "Grafana Labs",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-11",
-    "url": "https://weworkremotely.com/remote-jobs/grafana-labs-ai-staff-application-security-engineer-uk-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: United Kingdom (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observabi…"
-  },
-  {
     "source": "weworkremotely",
     "title": "Screening Manager",
     "company": "Coinbase",
@@ -664,19 +710,6 @@
     "posted_at": "2026-12-11",
     "url": "https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
     "description": "Headquarters: Canada Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed an…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Senior Product Marketing Manager",
-    "company": "Coder Technologies Inc.",
-    "location": "US Only",
-    "salary": "$146,000 - $219,000",
-    "tags": [
-      "marketing"
-    ],
-    "posted_at": "2026-12-10",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853",
-    "description": "The role Enterprises are under pressure to put AI coding agents to work across every team. Their security and platform leaders are under just as much pressure to keep code, data, and models under control. Coder lets them do both. We're hiring a Senior Product Marketing Manager to shape and tell that story: who we're for, why Coder wins, and how it lands in the field. If you like defining the work…"
   },
   {
     "source": "weworkremotely",
