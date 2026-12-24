@@ -1,6 +1,298 @@
 [
   {
     "source": "remoteok",
+    "title": "System Software Integration and CI Engineer",
+    "company": "NVIDIA",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "devops"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
+    "description": "NVIDIAâs impact on computer graphics, personal computer gaming, and high-performance computing has been evolving for over 25 years. Itâs a distinctive heritage of innovation thatâs motivated by great technologyâand remarkable people. Currently, weâre harnessing the boundless possibilities of AI to build the next era of computing. An era where our GPU functions as the intelligence behind…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Contract Lifecycle Management Administrator",
+    "company": "NVIDIA",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "devops"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455",
+    "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can unde…"
+  },
+  {
+    "source": "remoteok",
+    "title": "VP, AI Safety",
+    "company": "CrowdStrike",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "devops"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+    "company": "CrowdStrike",
+    "location": "Asia",
+    "salary": "",
+    "tags": [
+      "devops"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Forward Deployed Engineer",
+    "company": "Vultr",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451",
+    "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage so…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Principal Software Engineer Cloud Networking",
+    "company": "Vultr",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
+    "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage so…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Fraud Ops Analyst",
+    "company": "Sardine",
+    "location": "US Only",
+    "salary": "$95,000 - $120,000",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://remoteOK.com/remote-jobs/remote-fraud-ops-analyst-sardine-1139449",
+    "description": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations. Sardineâs platform is strengthened by one of the fastest-growing fraud consortiums in the market, spanning more than 6 billion profiled device…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Regional Sales Manager, Enterprise Install Base (Remote, East)",
+    "company": "Glean",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-enterprise-install-base-remote-east-glean-1139442",
+    "description": "About Glean: Â Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industryâs most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizat…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Senior Solutions Architect, Deployment Readiness Engineering - DSX OS",
+    "company": "NVIDIA",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-solutions-architect-deployment-readiness-engineering-dsx-os?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "description": "Headquarters: US, CA, Santa Clara Join NVIDIA as a Senior Solutions Architect on the NVIS Deployment Readiness Engineering (DRE) team and contribute to shaping how the world's leading AI infrastructure is deployed at scale. In this role, you will partner with Product and Engineering teams to prepare NVIDIA Professional Services (NVIS) to successfully deploy and support DSX OS across customer AI F…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Technical Product Manager (AI) - PromoMats - Commercial Content",
+    "company": "Veeva Systems",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "description": "Headquarters: Massachusetts - Boston Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. At the heart of Veeva are our values: Do the Right Thing, Customer S…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Principal Program Manager - Migrations",
+    "company": "Snowflake",
+    "location": "Canada Only",
+    "salary": "",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://weworkremotely.com/remote-jobs/snowflake-principal-program-manager-migrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "description": "Headquarters: CA-Ontario-Toronto At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your imp…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Senior Data Engineer",
+    "company": "LiveKit",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://weworkremotely.com/remote-jobs/livekit-senior-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "description": "Headquarters: United States (Remote) About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, observe, and evaluate agents in production. Founded in 2021, LiveKit powers voice AI applications for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of others, collectivel…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Staff Product Designer, AI Automations and Events",
+    "company": "GitLab",
+    "location": "EMEA Only",
+    "salary": "",
+    "tags": [
+      "Design",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+    "description": "Headquarters: Remote, Israel; Remote, Poland; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to s…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Staff Product Designer, AI Models",
+    "company": "GitLab",
+    "location": "EMEA Only",
+    "salary": "",
+    "tags": [
+      "Design",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-23",
+    "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-models?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+    "description": "Headquarters: Remote, Israel; Remote, Poland; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to s…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Renewal Specialist - Europe",
+    "company": "Graylog",
+    "location": "UK Only",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-22",
+    "url": "https://remoteOK.com/remote-jobs/remote-renewal-specialist-europe-graylog-1139434",
+    "description": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform brings together scalable log management, real-time visibility, and explainable AI that supports analysts with clear insights instead of black-box guesses. It helps teams zero in on real…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Renewal Specialist - North America",
+    "company": "Graylog",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-22",
+    "url": "https://remoteOK.com/remote-jobs/remote-renewal-specialist-north-america-graylog-1139432",
+    "description": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform brings together scalable log management, real-time visibility, and explainable AI that supports analysts with clear insights instead of black-box guesses. It helps teams zero in on real…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Audit/Accounting AI Solutions Specialist",
+    "company": "Thomson Reuters",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "finance"
+    ],
+    "posted_at": "2026-12-22",
+    "url": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431",
+    "description": "Audit/Accounting AI Solutions Specialist Job Description: We are building the next generation of AI-powered platforms for tax, audit, and accounting professionals, and we're looking tech-savvy auditors and accountants to translate their subject matter expertise into our fiduciary grade AI solutions. As an AI Specialist, you will develop and evaluate AI product functionality that will change how p…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Data Scientist, Go-To-Market Strategy & Transformation",
+    "company": "Red Hat",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-22",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424",
+    "description": "About the Job Red Hatâs Global Sales Go-To-Market (GTM) team is looking for a high-impact Senior Data Scientist to bridge the gap between complex data architecture and executive strategy. This isnât a \"maintenance\" roleâyou will be an architect of change, leveraging AI, advanced statistics, and a builderâs mindset to reinvent how we handle quotas, incentives, and sales capacity. We need a…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Manager, AI Implementation (Firm Library & Integrations)",
+    "company": "Thomson Reuters",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-22",
+    "url": "https://remoteOK.com/remote-jobs/remote-manager-ai-implementation-firm-library-integrations-thomson-reuters-1139421",
+    "description": "Job Description The Manager, AI Implementation (Firm Library & Integrations) is the technical owner of how law firms connect their own documents to Noetica. This person leads Firm Library deployments on iManage Cloud, from self-serve Turnkey setups to earlier managed integrations and their move onto Turnkey, and makes sure each one reaches production with ethical walls and permissions enforced an…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Project Manager",
+    "company": "Think Ahead",
+    "location": "US Only",
+    "salary": "$130,000 - $160,000",
+    "tags": [
+      "exec"
+    ],
+    "posted_at": "2026-12-22",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-think-ahead-1139415",
+    "description": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. Â AtÂ AHEAD, we prioritize creating a culture of belonging,Â where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone to…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Business Finance Manager",
+    "company": "Lyzr Inc.",
+    "location": "Bengaluru",
+    "salary": "",
+    "tags": [
+      "exec",
+      "design",
+      "saas",
+      "infosec",
+      "full stack",
+      "customer support",
+      "marketing",
+      "finance",
+      "c",
+      "cloud",
+      "excel",
+      "recruiter",
+      "full time",
+      "digital nomad"
+    ],
+    "posted_at": "2026-12-22",
+    "url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
+    "description": "About Lyzr Lyzr is a Series Aâbacked enterprise AI company building a full-stack agent infrastructure platform that helps organizations design, deploy, and govern AI agents. Our platform enables enterprises to move beyond isolated AI use cases and into reliable, production-grade agentic workflows with strong controls around security, accuracy, and compliance. Recognized by Accenture and Harvard…"
+  },
+  {
+    "source": "remoteok",
     "title": "Principal Product Manager, AI Systems (Remote)",
     "company": "CrowdStrike",
     "location": "US Only",
@@ -138,34 +430,6 @@
   },
   {
     "source": "weworkremotely",
-    "title": "GTM Engineer, Customer Success",
-    "company": "Nooks",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "Customer Support",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-22",
-    "url": "https://weworkremotely.com/remote-jobs/nooks-gtm-engineer-customer-success?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "description": "Headquarters: United States (Any Time Zone) About Nooks.ai : Nooks is the Revenue Agent Platform where human sellers and AI agents work together to drive pipeline and win more deals. Sellers and agents operate within a single platform, sharing account context and infrastructure across the entire revenue lifecycle, from first touch to renewal. Trained on over a billion real sales interactions, Noo…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "AI Solutions Architect",
-    "company": "Thomson Reuters",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "Customer Support",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-22",
-    "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-ai-solutions-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "description": "Headquarters: United States of America, New York, New York Job Description Noetica, a Thomson Reuters company, is hiring an AI Solutions Architect to lead client relationships for NTR, our credit term risk platform. NTR extracts and benchmarks terms from credit agreements and bond indentures against comparable market precedent, giving credit teams a term-level view of how permissive or protective…"
-  },
-  {
-    "source": "weworkremotely",
     "title": "Senior Security Software Engineer, Vulnerability Operations",
     "company": "NVIDIA",
     "location": "USA Only",
@@ -177,20 +441,6 @@
     "posted_at": "2026-12-22",
     "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-security-software-engineer-vulnerability-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "description": "Headquarters: US, CA, Remote NVIDIA's Vulnerability Operations organization is looking for a Senior Security Software Engineer to help design, operate, and scale our AI-powered vulnerability operations platform. This platform uses LLM agents to scan tens of thousands of repositories and live web applications across NVIDIA, then unifies, verifies, and routes those findings to the engineers who can…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Director, Campaign Management, Auction",
-    "company": "Doximity",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "Product",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-22",
-    "url": "https://weworkremotely.com/remote-jobs/doximity-director-campaign-management-auction?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "description": "Headquarters: Remote (U.S.) Director, Campaign Management, Auction Location: Remote, US About Doximity Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered workflow platform is trusted by over 85% of U.S. physicians and 300+ health systems. Doximity's mission is to help clinicians be more productive so they can provide better care for thei…"
   },
   {
     "source": "remoteok",
@@ -262,19 +512,6 @@
     "posted_at": "2026-12-21",
     "url": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
     "description": "Job Description Are you passionate about the chance to bring your automation and quality assurance experience to a world class organization that is leading the way in both content and technology to serve and protect our citizens home and abroad? Do you have the skills necessary to deliver high-quality client solutions? Then Thomson Reuters Special Services (TRSS) is looking for you! As a Sr. Auto…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Cloud Incident Response Sr. Consultant (Remote)",
-    "company": "CrowdStrike",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "devops"
-    ],
-    "posted_at": "2026-12-21",
-    "url": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
-    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
   },
   {
     "source": "remoteok",
@@ -353,20 +590,6 @@
     "posted_at": "2026-12-21",
     "url": "https://remoteOK.com/remote-jobs/remote-manager-senior-manager-forward-deployed-engineering-databricks-1139346",
     "description": "CSQ427R331 About the Team Databricks' Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team. We work with our most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions. We deliver impactful business solutions built on the Databricks Data Intelligence Platform while enabling our team to push their curi…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Principal Product Manager, AI Software Factory",
-    "company": "GitLab",
-    "location": "EMEA Only",
-    "salary": "",
-    "tags": [
-      "Product",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-21",
-    "url": "https://weworkremotely.com/remote-jobs/gitlab-principal-product-manager-ai-software-factory?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "description": "Headquarters: Remote Ireland; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more…"
   },
   {
     "source": "remoteok",
@@ -507,97 +730,6 @@
     "description": "Job Description We're seeking a dynamic Pre-Sales Legal Engineer to drive the adoption of our cutting-edge AI solutions in the legal technology space. In this pivotal role, you'll bridge the gap between innovative AI products and client success, working alongside senior sales executives to deliver transformative solutions to law firms and legal departments. As a trusted advisor and strategic part…"
   },
   {
-    "source": "remoteok",
-    "title": "Software Engineer III - AI SDLC Engineer (Remote)",
-    "company": "CrowdStrike",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "devops"
-    ],
-    "posted_at": "2026-12-19",
-    "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
-    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
-    "company": "CrowdStrike",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "product"
-    ],
-    "posted_at": "2026-12-19",
-    "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
-    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
-  },
-  {
-    "source": "remoteok",
-    "title": "People Operations Lead",
-    "company": "HighLevel",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-12-19",
-    "url": "https://remoteOK.com/remote-jobs/remote-people-operations-lead-highlevel-1139271",
-    "description": "Â Â About HighLevel HighLevel is the AI-powered business operating system that has served about 1 million businesses worldwide. We started in 2018 with one conviction: help small businesses get more customers and make more money. That conviction hasnât changed. What has changed is the scale at which weâre doing it. What started as an agency platform grew into a full operating system with AI a…"
-  },
-  {
-    "source": "remoteok",
-    "title": "AI Solutions Specialist Editor",
-    "company": "Thomson Reuters",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "product"
-    ],
-    "posted_at": "2026-12-19",
-    "url": "https://remoteOK.com/remote-jobs/remote-ai-solutions-specialist-editor-thomson-reuters-1139269",
-    "description": "AI Solutions Specialist Editor Â Job Description We are seeking a passionate tax professional who thrives at the intersection of tax advisory expertise and applied AI. The ideal candidate is a lifelong learner with an insatiable curiosity about tax law, its practical application to real client scenarios, and how AI can transform the way that expertise reaches customers. They are excited about sta…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Lifecycle Value Manager, Metca",
-    "company": "Everpure",
-    "location": "EMEA",
-    "salary": "",
-    "tags": [
-      "sales"
-    ],
-    "posted_at": "2026-12-19",
-    "url": "https://remoteOK.com/remote-jobs/remote-lifecycle-value-manager-metca-everpure-1139254",
-    "description": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. This type of workâwor…"
-  },
-  {
-    "source": "remoteok",
-    "title": "IT & Compliance Operations Lead",
-    "company": "Ethena",
-    "location": "US Only",
-    "salary": "$90,000 - $120,000",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-12-19",
-    "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
-    "description": "Who we are Weâre Ethena, an AI platform thatâs revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and Disclosures to Training, Hotline, and Analytics, our agents work together to drive smarter, faster, human-led decision-making. Hotline and training data rolls up into ful…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Project Coordinator",
-    "company": "VergeSense",
-    "location": "US Only",
-    "salary": "$62,400 - $70,720",
-    "tags": [
-      "other"
-    ],
-    "posted_at": "2026-12-19",
-    "url": "https://remoteOK.com/remote-jobs/remote-project-coordinator-vergesense-1139247",
-    "description": "About VergeSense VergeSense is the Workplace AI Platform for enterprise real estate teams. Global companies use Meridian to decide how much space they need, where they need it, and how to design it, in minutes instead of months. More than 200 enterprises in 50+ countries rely on us for better, faster space planning decisions. We're a lean team with a high bar. We hire people who own outcomes, mov…"
-  },
-  {
     "source": "weworkremotely",
     "title": "Python Coding AI Trainer",
     "company": "Code4AI",
@@ -610,32 +742,6 @@
     "posted_at": "2026-12-19",
     "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
     "description": "Headquarters: AZ URL: https://codeforai.tech/ At Code4AI , you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a 100% remote, flexible contract role (part-time or full-time) open exclusively to candidates residing in Canada, the USA, the UK, and Australia , paying $55 – $125/hr USD based on project complexity and performan…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Sr. Corporate Account Executive (Remote, NZD)",
-    "company": "CrowdStrike",
-    "location": "Oceania",
-    "salary": "",
-    "tags": [
-      "sales"
-    ],
-    "posted_at": "2026-12-18",
-    "url": "https://remoteOK.com/remote-jobs/remote-sr-corporate-account-executive-remote-nzd-crowdstrike-1139238",
-    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Full Stack Engineer III - Infrastructure team (Remote)",
-    "company": "CrowdStrike",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-12-18",
-    "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
-    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
   },
   {
     "source": "remotive",
@@ -728,20 +834,6 @@
     "posted_at": "2026-12-17",
     "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
     "description": "Headquarters: 1111B S Governors Ave, #80212 Dover, DE 19904, United States URL: http://mylunavia.com AI Short Dramas | Direct Response Scripts | Meta Ads | Full-Time or Part-Time For every $1M your ads spend, you earn $10,000 to $30,000. AI dramas are where we're putting our spend, and we want the strategists who write the best ones. You start at 1% of the ad spend behind your ads. Hit your bonus…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Mortgage Originator - Team Leader - Remote",
-    "company": "Mortgage and Beyond",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "Management and Finance",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-17",
-    "url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "description": "Headquarters: Dallas, Texas Job Description Job Description As a Team Lead: Learn to be a \"Business Owner\" - Recruit and inspire your Mortgage \"Team\" (with support and guidance) Help train and coach self-sourcing loan officers in prospecting, sales, conversions Help loan officers convert company generated leads Use our proprietary GoHighlevel \"Mortgage Book\" CRM with marketing automation, SMS, Em…"
   },
   {
     "source": "weworkremotely",
