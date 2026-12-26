@@ -1,6 +1,59 @@
 [
   {
     "source": "remoteok",
+    "title": "Platform Professional Services Architect (Remote, MEX)",
+    "company": "CrowdStrike",
+    "location": "North America",
+    "salary": "",
+    "tags": [
+      "devops"
+    ],
+    "posted_at": "2026-12-25",
+    "url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Subcontractor Manager - Incident Response Services (Remote)",
+    "company": "CrowdStrike",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "devops"
+    ],
+    "posted_at": "2026-12-25",
+    "url": "https://remoteOK.com/remote-jobs/remote-subcontractor-manager-incident-response-services-remote-crowdstrike-1139525",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "CrowdStrike Next-Gen SIEM Associate Consultant (Remote)",
+    "company": "CrowdStrike",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-25",
+    "url": "https://weworkremotely.com/remote-jobs/crowdstrike-crowdstrike-next-gen-siem-associate-consultant-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "description": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per d…"
+  },
+  {
+    "source": "remoteok",
+    "title": "AI/ML Engineer",
+    "company": "Solvative",
+    "location": "Asia",
+    "salary": "",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-24",
+    "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+    "description": "AI/ML Engineer Company: Solvative Experience: 2â3 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2â3 years of experience in developing and implementing production-grade AI/ML solutions. The ideal candidate should have strong fundamentals in Machine Learning, predictive analytics, and classification algorithms, al…"
+  },
+  {
+    "source": "remoteok",
     "title": "Associate General Counsel, Global Trade",
     "company": "NVIDIA",
     "location": "US Only",
@@ -201,48 +254,6 @@
     "description": "Headquarters: USA - Remote, CA As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events p…"
   },
   {
-    "source": "weworkremotely",
-    "title": "Senior Network Engineer - 3rd Shift",
-    "company": "Vultr",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-24",
-    "url": "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Software Engineer, Marketing AI & Automation",
-    "company": "TRM Labs",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-24",
-    "url": "https://weworkremotely.com/remote-jobs/trm-labs-software-engineer-marketing-ai-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secur…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "[CONTRACT] Finance Systems Specialist/Lead (Pigment)",
-    "company": "Docker",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-24",
-    "url": "https://weworkremotely.com/remote-jobs/docker-contract-finance-systems-specialist-lead-pigment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: United States About Docker Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, Docker extends that same trust to the AI era. Docker Hardened Images form the foundation agentic code is built…"
-  },
-  {
     "source": "remoteok",
     "title": "Senior Employee Relations Partner",
     "company": "Guidewire",
@@ -437,20 +448,6 @@
     "posted_at": "2026-12-23",
     "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-enterprise-install-base-remote-east-glean-1139442",
     "description": "About Glean: Â Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industryâs most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizat…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Senior Solutions Architect, Deployment Readiness Engineering - DSX OS",
-    "company": "NVIDIA",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-23",
-    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-solutions-architect-deployment-readiness-engineering-dsx-os?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: US, CA, Santa Clara Join NVIDIA as a Senior Solutions Architect on the NVIS Deployment Readiness Engineering (DRE) team and contribute to shaping how the world's leading AI infrastructure is deployed at scale. In this role, you will partner with Product and Engineering teams to prepare NVIDIA Professional Services (NVIS) to successfully deploy and support DSX OS across customer AI F…"
   },
   {
     "source": "weworkremotely",
@@ -721,64 +718,6 @@
     "description": "Mind Computing is seeking a fulltime, 100% remote DevOps Engineer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will design, implement, and manage scalable, secure, and reliable cloud infrastructure within Amazon Web Services (AWS). This role will focus on infrastructure automation, infrastructure-as-code (IaC), CI/CD pipelines, cloud security, and operati…"
   },
   {
-    "source": "remoteok",
-    "title": "Software Delivery Manager",
-    "company": "Think Ahead",
-    "location": "US Only",
-    "salary": "$110,000 - $150,000",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-12-21",
-    "url": "https://remoteOK.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377",
-    "description": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. Â AtÂ AHEAD, we prioritize creating a culture of belonging,Â where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone to…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Frontend Engineer",
-    "company": "Airalo",
-    "location": "UK Only",
-    "salary": "$72,400 - $108,600",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-12-21",
-    "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
-    "description": "Help Us Build The Future of Travel At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world. Today, we're a team of 400+ people across 60+ countries, building a product used by travelers every day. We've grown quickly, but we've wo…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Regional HR Manager",
-    "company": "Act",
-    "location": "Beijing",
-    "salary": "",
-    "tags": [
-      "hr",
-      "exec",
-      "sys admin",
-      "customer support",
-      "payroll",
-      "mobile",
-      "ops"
-    ],
-    "posted_at": "2026-12-21",
-    "url": "https://remoteOK.com/remote-jobs/remote-regional-hr-manager-act-1139360",
-    "description": "About ActAI There are over 5 billion users using basic applications today such email, notes, tasks, calendar and they're not AI-native. Our mission is to build proactive applications for anyone in the world, who are not used to complex prompting. We aim to bring intelligence to conversations, errands, organising and workflows, with minimal to no prompting. Our first application is an agent-first…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Sr. Automation QA Engineer",
-    "company": "Thomson Reuters",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "product"
-    ],
-    "posted_at": "2026-12-21",
-    "url": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
-    "description": "Job Description Are you passionate about the chance to bring your automation and quality assurance experience to a world class organization that is leading the way in both content and technology to serve and protect our citizens home and abroad? Do you have the skills necessary to deliver high-quality client solutions? Then Thomson Reuters Special Services (TRSS) is looking for you! As a Sr. Auto…"
-  },
-  {
     "source": "weworkremotely",
     "title": "Python Coding AI Trainer",
     "company": "Code4AI",
@@ -990,33 +929,5 @@
     "posted_at": "2026-12-12",
     "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
     "description": "Headquarters: Maryland Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Screening Manager",
-    "company": "Coinbase",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Back-End Programming",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-11",
-    "url": "https://weworkremotely.com/remote-jobs/coinbase-screening-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complac…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Senior Software Engineer, Core Service Interfaces",
-    "company": "Okta",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Back-End Programming",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-11",
-    "url": "https://weworkremotely.com/remote-jobs/okta-senior-software-engineer-core-service-interfaces?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "description": "Headquarters: Canada Remote Secure Every Identity, from AI to Human Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed an…"
   }
 ]
