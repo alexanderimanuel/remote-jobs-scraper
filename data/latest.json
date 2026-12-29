@@ -1,17 +1,45 @@
 [
   {
     "source": "weworkremotely",
-    "title": "Partner Manager, Japan",
-    "company": "Glean",
-    "location": "Asia Only",
+    "title": "Marketing Contractor",
+    "company": "Lessonface, PBC",
+    "location": "Anywhere in the World",
     "salary": "",
     "tags": [
-      "Customer Support",
+      "Sales and Marketing",
+      "Contract"
+    ],
+    "posted_at": "2026-12-29",
+    "url": "https://weworkremotely.com/remote-jobs/lessonface-pbc-marketing-contractor?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "description": "Headquarters: Aiken, SC URL: https://lessonface.com Part-time independent contractor · Remote · 10-15 hours per week· $30-50 per hour, based on experience Lessonface is looking for a marketing contractor to help with our marketing strategy and execution: Write our email newsletters, create posts for our social media, improve how people find us through search, and assist with other projects as nee…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Software QA / Test Automation Engineer - 2 positions - 100% remote",
+    "company": "System One",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "Full-Stack Programming",
       "Full-Time"
     ],
     "posted_at": "2026-12-28",
-    "url": "https://weworkremotely.com/remote-jobs/glean-partner-manager-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "description": "Headquarters: Remote - Japan About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust AP…"
+    "url": "https://weworkremotely.com/remote-jobs/system-one-software-qa-test-automation-engineer-2-positions-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters: Ashburn, Virginia Job Description Job Description Job Title: Software QA / Test Automation Engineer Number of positions: 2, Mid and Senior Level Location: 100 % remote BUT local to MD, VA, DC Type: Contract, 1 year expected Compensation: W-2 only, negotiable Hours: 40 hours/week Security Clearance: FAA end client, requires citizenship with Public Trust Responsibilities Design, devel…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Sr. Data Governance Product Manager (Remote)",
+    "company": "CrowdStrike",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-28",
+    "url": "https://weworkremotely.com/remote-jobs/crowdstrike-sr-data-governance-product-manager-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "description": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per d…"
   },
   {
     "source": "remoteok",
@@ -313,34 +341,6 @@
     "description": "Headquarters: US, CA, Santa Clara NVIDIA is seeking a Senior Software Engineer to help us develop distributed storage services for AI/ML. In this role you will work closely with the broader NVIDIA team to design and build a reliable, scalable, and efficient storage-as-a-service tailored to AI applications that can be deployed anywhere and scale without limitations. This service supports the whole…"
   },
   {
-    "source": "weworkremotely",
-    "title": "Senior Systems Engineer -- Agentic AI",
-    "company": "NVIDIA",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-24",
-    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-systems-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: US, TX, Austin Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which GPUs serve as the brains of computers, robots, and self-driving cars that can understand and interact with the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. NVIDIA is hiring a Senior Software Architect in…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Incident Response Senior Consultant",
-    "company": "CrowdStrike",
-    "location": "Asia Only",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-24",
-    "url": "https://weworkremotely.com/remote-jobs/crowdstrike-incident-response-senior-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: Singapore - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events…"
-  },
-  {
     "source": "remoteok",
     "title": "Senior Employee Relations Partner",
     "company": "Guidewire",
@@ -633,19 +633,6 @@
   },
   {
     "source": "remoteok",
-    "title": "Senior Data Scientist, Go-To-Market Strategy & Transformation",
-    "company": "Red Hat",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-12-22",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424",
-    "description": "About the Job Red Hatâs Global Sales Go-To-Market (GTM) team is looking for a high-impact Senior Data Scientist to bridge the gap between complex data architecture and executive strategy. This isnât a \"maintenance\" roleâyou will be an architect of change, leveraging AI, advanced statistics, and a builderâs mindset to reinvent how we handle quotas, incentives, and sales capacity. We need a…"
-  },
-  {
-    "source": "remoteok",
     "title": "Manager, AI Implementation (Firm Library & Integrations)",
     "company": "Thomson Reuters",
     "location": "US Only",
@@ -656,19 +643,6 @@
     "posted_at": "2026-12-22",
     "url": "https://remoteOK.com/remote-jobs/remote-manager-ai-implementation-firm-library-integrations-thomson-reuters-1139421",
     "description": "Job Description The Manager, AI Implementation (Firm Library & Integrations) is the technical owner of how law firms connect their own documents to Noetica. This person leads Firm Library deployments on iManage Cloud, from self-serve Turnkey setups to earlier managed integrations and their move onto Turnkey, and makes sure each one reaches production with ethical walls and permissions enforced an…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Senior Project Manager",
-    "company": "Think Ahead",
-    "location": "US Only",
-    "salary": "$130,000 - $160,000",
-    "tags": [
-      "exec"
-    ],
-    "posted_at": "2026-12-22",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-think-ahead-1139415",
-    "description": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. Â AtÂ AHEAD, we prioritize creating a culture of belonging,Â where all perspectives and voices are represented, valued, respected, and heard. We create spaces to empower everyone to…"
   },
   {
     "source": "remoteok",
@@ -779,20 +753,6 @@
   },
   {
     "source": "weworkremotely",
-    "title": "Digital Product Manager - Site UX (Remote)",
-    "company": "CrowdStrike",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "Design",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-22",
-    "url": "https://weworkremotely.com/remote-jobs/crowdstrike-digital-product-manager-site-ux-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-    "description": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per d…"
-  },
-  {
-    "source": "weworkremotely",
     "title": "Python Coding AI Trainer",
     "company": "Code4AI",
     "location": "Anywhere in the World",
@@ -804,54 +764,6 @@
     "posted_at": "2026-12-19",
     "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
     "description": "Headquarters: AZ URL: https://codeforai.tech/ At Code4AI , you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a 100% remote, flexible contract role (part-time or full-time) open exclusively to candidates residing in Canada, the USA, the UK, and Australia , paying $55 – $125/hr USD based on project complexity and performan…"
-  },
-  {
-    "source": "remotive",
-    "title": "Senior React Full-stack Developer",
-    "company": "Lemon.io",
-    "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
-    "salary": "",
-    "tags": [
-      "Software Development",
-      ".Net",
-      "android",
-      "AWS",
-      "C++",
-      "fullstack",
-      "golang",
-      "ios",
-      "java",
-      "magento",
-      "node.js",
-      "php",
-      "python",
-      "react",
-      "react js",
-      "ruby/rails",
-      "scala",
-      "security",
-      "shopify",
-      "UI/UX",
-      "wordpress",
-      "blockchain",
-      "AI/ML",
-      "automation",
-      "project management",
-      "react native",
-      "rust",
-      "product management",
-      "electron",
-      "solidity",
-      "Typescript",
-      "angular",
-      "Site Reliability",
-      "infrastructure security",
-      "next.js",
-      "infrastructure"
-    ],
-    "posted_at": "2026-12-18",
-    "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-    "description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on your seniority and skills We find the projects. No client hunting or rate negotiations. We match you manually based on you…"
   },
   {
     "source": "remotive",
@@ -885,34 +797,6 @@
   },
   {
     "source": "weworkremotely",
-    "title": "AI Drama Creative Strategist - $3K-$10K/mo Base + % of Ad Spend + Uncapped Bonuses",
-    "company": "Lunavia",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Sales and Marketing",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-17",
-    "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-creative-strategist-3k-10k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-    "description": "Headquarters: 1111B S Governors Ave, #80212 Dover, DE 19904, United States URL: http://mylunavia.com AI Short Dramas | Direct Response Scripts | Meta Ads | Full-Time or Part-Time For every $1M your ads spend, you earn $10,000 to $30,000. AI dramas are where we're putting our spend, and we want the strategists who write the best ones. You start at 1% of the ad spend behind your ads. Hit your bonus…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Mortgage Originator - Team Leader - Remote",
-    "company": "Mortgage and Beyond",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "Management and Finance",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-17",
-    "url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "description": "Headquarters: Dallas, Texas Job Description Job Description As a Team Lead: Learn to be a \"Business Owner\" - Recruit and inspire your Mortgage \"Team\" (with support and guidance) Help train and coach self-sourcing loan officers in prospecting, sales, conversions Help loan officers convert company generated leads Use our proprietary GoHighlevel \"Mortgage Book\" CRM with marketing automation, SMS, Em…"
-  },
-  {
-    "source": "weworkremotely",
     "title": "Senior Software Engineer",
     "company": "Collaboration.Ai",
     "location": "Anywhere in the World",
@@ -938,42 +822,5 @@
     "posted_at": "2026-12-15",
     "url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
     "description": "Headquarters: Tallinn, Estonia URL: https://fansapi.com Contractor (B2B), remote. Europe or the Americas preferred. We mainly need coverage of US time zones. You're a developer who likes helping customers of every technical level, from senior developers to people building their first integration with AI coding tools. Our AI handles most of our support. You'll support our customers at L1 and L2 fo…"
-  },
-  {
-    "source": "remotive",
-    "title": "Tech Lead Full-Stack Rails Engineer",
-    "company": "Mitre Media",
-    "location": "USA, Canada, USA timezones",
-    "salary": "$170k - $200k",
-    "tags": [
-      "Software Development",
-      "api",
-      "CSS",
-      "docker",
-      "elasticsearch",
-      "fullstack",
-      "html",
-      "javascript",
-      "kubernetes",
-      "postgresql",
-      "react",
-      "ror",
-      "ruby/rails",
-      "AI/ML",
-      "CAD",
-      "advertising",
-      "Redis",
-      "ES6",
-      "web applications",
-      "MySQL",
-      "NLP",
-      "fintech",
-      "Micro services",
-      "github",
-      "system architecture"
-    ],
-    "posted_at": "2026-12-14",
-    "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-    "description": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve served individual investors, financial advisors, and top asset managers like BlackRock and Vanguard through our premium data…"
   }
 ]
