@@ -1,5 +1,31 @@
 [
   {
+    "source": "remoteok",
+    "title": "Product Manager - AI Inference & Model Serving",
+    "company": "Mirantis",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "product"
+    ],
+    "posted_at": "2026-12-29",
+    "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+    "description": "Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and data-intensive applications. By combining open source innovation with deep expertise in Kubernetes orchestration, Mirantis empowers platform engineering teams to deliver composable, producti…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Product Manager, AI Inference Infrastructure",
+    "company": "Mirantis",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "product"
+    ],
+    "posted_at": "2026-12-29",
+    "url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-infrastructure-mirantis-1139562",
+    "description": "Company Description About Mirantis & the Role Mirantis builds k0rdent AI , a Kubernetes-native control plane for operating GPU infrastructure and distributed AI workloads across on-premises, cloud, edge, and sovereign data centers. Weâre hiring a Product Manager to own AI inference and model serving on k0rdent AI âspanning both product technology and go-to-market. You will define how neocloud…"
+  },
+  {
     "source": "weworkremotely",
     "title": "Marketing Contractor",
     "company": "Lessonface, PBC",
@@ -12,6 +38,72 @@
     "posted_at": "2026-12-29",
     "url": "https://weworkremotely.com/remote-jobs/lessonface-pbc-marketing-contractor?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
     "description": "Headquarters: Aiken, SC URL: https://lessonface.com Part-time independent contractor · Remote · 10-15 hours per week· $30-50 per hour, based on experience Lessonface is looking for a marketing contractor to help with our marketing strategy and execution: Write our email newsletters, create posts for our social media, improve how people find us through search, and assist with other projects as nee…"
+  },
+  {
+    "source": "weworkremotely",
+    "title": "Senior System Software Engineer",
+    "company": "NVIDIA",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "Product",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-29",
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "description": "Headquarters: US, CA, Remote NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-drivi…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Cloud Services Software Engineer",
+    "company": "NVIDIA",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "devops"
+    ],
+    "posted_at": "2026-12-28",
+    "url": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+    "description": "Joining NVIDIA's DGX Cloud Team means contributing to the infrastructure that powers our innovative AI research. This team focuses on optimizing efficiency and resiliency of ML workloads, as well as developing scalable AI infrastructure tools and services. Our objective is to deliver a stable, scalable environment for AI researchers, providing them with the vital resources and scale to champion i…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior HPC Networking Engineer",
+    "company": "Mirantis",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "customer support"
+    ],
+    "posted_at": "2026-12-28",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
+    "description": "Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and data-intensive applications. By combining open source innovation with deep expertise in Kubernetes orchestration, Mirantis empowers platform engineering teams to deliver composable, producti…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+    "company": "PDI Technologies",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-28",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+    "description": "At PDI Technologies, we empower some of the world's leading convenience retail and petroleum brands with cutting-edge technology solutions that drive growth and operational efficiency. By âConnecting Convenienceâ across the globe, we empower businesses to increase productivity, make more informed decisions, and engage faster with customers through loyalty programs, shopper insights, and unmat…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Technical Support Representative",
+    "company": "Entrata",
+    "location": "US Only",
+    "salary": "$36,296 - $56,805",
+    "tags": [
+      "customer support"
+    ],
+    "posted_at": "2026-12-28",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-support-representative-entrata-1139540",
+    "description": "Since 2003, Entrata has evolved from a visionary, student-led startup into a global leader in AI-driven property management technology. Today, we power the industry's most essential operating system, serving owners and residents worldwide through a comprehensive suite of intelligent leasing, payment, and communication tools powered by cutting-edge AI. With a proven track record of sustained growt…"
   },
   {
     "source": "weworkremotely",
@@ -313,34 +405,6 @@
     "description": "Headquarters: Austin,TX URL: https://withchief.com/ Compensation: $1,500–$2,500 USD/month base + uncapped performance bonuses [OTE: $40K-50K] Working hours: Overlap with US Central Time About Chief We’re a venture-backed fintech startup on a mission to reinvent how banks lend to small businesses, using AI to transform a multibillion-dollar industry and get more capital into the hands of entrepren…"
   },
   {
-    "source": "weworkremotely",
-    "title": "Senior Production Engineer, Object Store - DGX Cloud",
-    "company": "NVIDIA",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-24",
-    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: US, CA, Santa Clara NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Senior Distributed Software Engineer, Golang - DGX Cloud",
-    "company": "NVIDIA",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "DevOps and Sysadmin",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-24",
-    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "description": "Headquarters: US, CA, Santa Clara NVIDIA is seeking a Senior Software Engineer to help us develop distributed storage services for AI/ML. In this role you will work closely with the broader NVIDIA team to design and build a reliable, scalable, and efficient storage-as-a-service tailored to AI applications that can be deployed anywhere and scale without limitations. This service supports the whole…"
-  },
-  {
     "source": "remoteok",
     "title": "Senior Employee Relations Partner",
     "company": "Guidewire",
@@ -365,19 +429,6 @@
     "posted_at": "2026-12-23",
     "url": "https://remoteOK.com/remote-jobs/remote-principal-solutions-engineer-amazon-connect-cdw-1139476",
     "description": "Job Summary Â A Principal Field Solution Engineer is responsible for designing, implementing, and maintaining cloud-based contact center solutions using Amazon Connect, AWS's omnichannel contact center service. This role involves collaborating with cross-functional teams to create scalable, AI-powered customer experiences, often integrating with other AWS services like Lex, Lambda, DynamoDB, Bedr…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Market Unit Leader - Insurance",
-    "company": "WNS Global Services",
-    "location": "UK Only",
-    "salary": "",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-12-23",
-    "url": "https://remoteOK.com/remote-jobs/remote-market-unit-leader-insurance-wns-global-services-1139472",
-    "description": "Company Description About Capgemini Intelligent Business Operations (IBO) Transforming Business Operations. Powered by AI. Driven by Innovation. Capgemini's Intelligent Business Operations (IBO) is a newly established Global Business Line that brings together the complementary strengths of Capgemini Business Services and WNS, creating a powerful platform for delivering next-generation, AI-enabled…"
   },
   {
     "source": "remoteok",
@@ -594,32 +645,6 @@
   },
   {
     "source": "remoteok",
-    "title": "Renewal Specialist - Europe",
-    "company": "Graylog",
-    "location": "UK Only",
-    "salary": "",
-    "tags": [
-      "sales"
-    ],
-    "posted_at": "2026-12-22",
-    "url": "https://remoteOK.com/remote-jobs/remote-renewal-specialist-europe-graylog-1139434",
-    "description": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform brings together scalable log management, real-time visibility, and explainable AI that supports analysts with clear insights instead of black-box guesses. It helps teams zero in on real…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Renewal Specialist - North America",
-    "company": "Graylog",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "sales"
-    ],
-    "posted_at": "2026-12-22",
-    "url": "https://remoteOK.com/remote-jobs/remote-renewal-specialist-north-america-graylog-1139432",
-    "description": "Graylog builds the AI-powered SIEM and log management platform that security and IT teams rely on to quickly catch threats, investigate with clarity, and control data costs â all without trade-offs. Our platform brings together scalable log management, real-time visibility, and explainable AI that supports analysts with clear insights instead of black-box guesses. It helps teams zero in on real…"
-  },
-  {
-    "source": "remoteok",
     "title": "Audit/Accounting AI Solutions Specialist",
     "company": "Thomson Reuters",
     "location": "US Only",
@@ -669,19 +694,6 @@
     "posted_at": "2026-12-22",
     "url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
     "description": "About Lyzr Lyzr is a Series Aâbacked enterprise AI company building a full-stack agent infrastructure platform that helps organizations design, deploy, and govern AI agents. Our platform enables enterprises to move beyond isolated AI use cases and into reliable, production-grade agentic workflows with strong controls around security, accuracy, and compliance. Recognized by Accenture and Harvard…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Principal Product Manager, AI Systems (Remote)",
-    "company": "CrowdStrike",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "product"
-    ],
-    "posted_at": "2026-12-22",
-    "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
-    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
   },
   {
     "source": "remoteok",
@@ -739,20 +751,6 @@
   },
   {
     "source": "weworkremotely",
-    "title": "AI Sales Specialist - Telco & Cable",
-    "company": "Red Hat",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "Product",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-22",
-    "url": "https://weworkremotely.com/remote-jobs/red-hat-ai-sales-specialist-telco-cable?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "description": "Headquarters: Atlanta - MSO The Sales Specialist is responsible for leading and managing the most complex net new/strategic sales opportunities, often involving multiple stakeholders and significant revenue potential. This role may lead other professional staff and mentors colleagues. The Sales Specialist exercises independent judgment and business acumen to resolve highly complex issues impactin…"
-  },
-  {
-    "source": "weworkremotely",
     "title": "Python Coding AI Trainer",
     "company": "Code4AI",
     "location": "Anywhere in the World",
@@ -797,6 +795,20 @@
   },
   {
     "source": "weworkremotely",
+    "title": "Mortgage Originator - Team Leader - Remote",
+    "company": "Mortgage and Beyond",
+    "location": "USA Only",
+    "salary": "",
+    "tags": [
+      "Management and Finance",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-17",
+    "url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "description": "Headquarters: Dallas, Texas Job Description Job Description As a Team Lead: Learn to be a \"Business Owner\" - Recruit and inspire your Mortgage \"Team\" (with support and guidance) Help train and coach self-sourcing loan officers in prospecting, sales, conversions Help loan officers convert company generated leads Use our proprietary GoHighlevel \"Mortgage Book\" CRM with marketing automation, SMS, Em…"
+  },
+  {
+    "source": "weworkremotely",
     "title": "Senior Software Engineer",
     "company": "Collaboration.Ai",
     "location": "Anywhere in the World",
@@ -808,19 +820,5 @@
     "posted_at": "2026-12-16",
     "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
     "description": "Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around the world. We unite people, technology, and purpose to accelerate breakthroughs that transform industries, empower communities, and create a more sustainable future. We collaborate…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Technical Support Engineer (Laravel/PHP)",
-    "company": "FansAPI",
-    "location": "Anywhere in the World",
-    "salary": "",
-    "tags": [
-      "Customer Support",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-15",
-    "url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "description": "Headquarters: Tallinn, Estonia URL: https://fansapi.com Contractor (B2B), remote. Europe or the Americas preferred. We mainly need coverage of US time zones. You're a developer who likes helping customers of every technical level, from senior developers to people building their first integration with AI coding tools. Our AI handles most of our support. You'll support our customers at L1 and L2 fo…"
   }
 ]
