@@ -1,6 +1,20 @@
 [
   {
     "source": "weworkremotely",
+    "title": "Senior DevOps Engineer - Robotics Simulation",
+    "company": "NVIDIA",
+    "location": "Canada Only",
+    "salary": "",
+    "tags": [
+      "DevOps and Sysadmin",
+      "Full-Time"
+    ],
+    "posted_at": "2026-12-31",
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "description": "Headquarters: Canada, Toronto We are looking for a Senior DevOps Engineer to build and scale the continuous integration, testing, and release infrastructure for NVIDIA Isaac Sim! NVIDIA Isaac Sim is a cutting-edge robotics simulation platform that empowers researchers and engineers to accelerate the development and deployment of intelligent robots. Leveraging the power of NVIDIA's AI and GPU tech…"
+  },
+  {
+    "source": "weworkremotely",
     "title": "Onboarding & Implementation Specialist",
     "company": "Hiver",
     "location": "USA Only",
@@ -12,6 +26,58 @@
     "posted_at": "2026-12-31",
     "url": "https://weworkremotely.com/remote-jobs/hiver-onboarding-implementation-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
     "description": "Headquarters: USA Remote Location: Remote – US (Eastern or Central Time Zone preferred) About Hiver: At Hiver, we’re building the future of customer service. We believe advances in AI present an unprecedented opportunity to fundamentally rethink how businesses serve their customers. We’re a growing team of engineers, designers, and business leaders solving some of the most interesting challenges…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Technical Recruiter (Remote Opportunity)",
+    "company": "VetsEZ",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "exec"
+    ],
+    "posted_at": "2026-12-30",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-technical-recruiter-remote-opportunity-vetsez-1139608",
+    "description": "VetsEZ is currently looking for a Senior Technical Recruiter for a 100% remote position supporting a growing portfolio of federal government healthcare technology programs. You will recruit for a wide range of Information Technology positions supporting cloud, software engineering, artificial intelligence (AI), machine learning (ML), data engineering, DevSecOps, cybersecurity, interoperability, e…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Sr. Principal Engineer, Frontier Agentic AI (Remote)",
+    "company": "CrowdStrike",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "devops"
+    ],
+    "posted_at": "2026-12-30",
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-principal-engineer-frontier-agentic-ai-remote-crowdstrike-1139602",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Technical Writer (Remote Opportunity)",
+    "company": "Mind Computing",
+    "location": "US Only",
+    "salary": "$65,000 - $75,000",
+    "tags": [
+      "other"
+    ],
+    "posted_at": "2026-12-30",
+    "url": "https://remoteOK.com/remote-jobs/remote-technical-writer-remote-opportunity-mind-computing-1139600",
+    "description": "Mind Computing is seeking a full-time, 100% remote Technical Writer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have a strong technical background and experience developing, maintaining, and delivering high-quality technical documentation. This individual will collaborate closely with development teams, technical stakeholders, and end-users to trans…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Regional Sales Manager, Public Sector (Transport)",
+    "company": "CrowdStrike",
+    "location": "UK Only",
+    "salary": "",
+    "tags": [
+      "sales"
+    ],
+    "posted_at": "2026-12-30",
+    "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-transport-crowdstrike-1139590",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
   },
   {
     "source": "remoteok",
@@ -569,19 +635,6 @@
   },
   {
     "source": "remoteok",
-    "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
-    "company": "CrowdStrike",
-    "location": "Asia",
-    "salary": "",
-    "tags": [
-      "devops"
-    ],
-    "posted_at": "2026-12-23",
-    "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
-    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
-  },
-  {
-    "source": "remoteok",
     "title": "Senior Forward Deployed Engineer",
     "company": "Vultr",
     "location": "US Only",
@@ -620,19 +673,6 @@
     "description": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations. Sardineâs platform is strengthened by one of the fastest-growing fraud consortiums in the market, spanning more than 6 billion profiled device…"
   },
   {
-    "source": "remoteok",
-    "title": "Regional Sales Manager, Enterprise Install Base (Remote, East)",
-    "company": "Glean",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "sales"
-    ],
-    "posted_at": "2026-12-23",
-    "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-enterprise-install-base-remote-east-glean-1139442",
-    "description": "About Glean: Â Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industryâs most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizat…"
-  },
-  {
     "source": "weworkremotely",
     "title": "Technical Product Manager (AI) - PromoMats - Commercial Content",
     "company": "Veeva Systems",
@@ -645,20 +685,6 @@
     "posted_at": "2026-12-23",
     "url": "https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
     "description": "Headquarters: Massachusetts - Boston Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead. At the heart of Veeva are our values: Do the Right Thing, Customer S…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Principal Program Manager - Migrations",
-    "company": "Snowflake",
-    "location": "Canada Only",
-    "salary": "",
-    "tags": [
-      "Product",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-23",
-    "url": "https://weworkremotely.com/remote-jobs/snowflake-principal-program-manager-migrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "description": "Headquarters: CA-Ontario-Toronto At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your imp…"
   },
   {
     "source": "weworkremotely",
@@ -689,19 +715,6 @@
     "description": "Headquarters: Remote, Israel; Remote, Poland; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to s…"
   },
   {
-    "source": "remoteok",
-    "title": "Audit/Accounting AI Solutions Specialist",
-    "company": "Thomson Reuters",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "finance"
-    ],
-    "posted_at": "2026-12-22",
-    "url": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431",
-    "description": "Audit/Accounting AI Solutions Specialist Job Description: We are building the next generation of AI-powered platforms for tax, audit, and accounting professionals, and we're looking tech-savvy auditors and accountants to translate their subject matter expertise into our fiduciary grade AI solutions. As an AI Specialist, you will develop and evaluate AI product functionality that will change how p…"
-  },
-  {
     "source": "weworkremotely",
     "title": "Senior PHP Developer, AI-assisted (part-time contract)",
     "company": "NetworkTigers, Inc.",
@@ -714,49 +727,5 @@
     "posted_at": "2026-12-22",
     "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
     "description": "Headquarters: San Mateo, California, USA URL: http://www.networktigers.com About us NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment (Cisco, Meraki, Juniper, Aruba, Fortinet) through our own Shopify store, Amazon and eBay. Our business runs on Rastro, an in-house PHP system that handles inventory, listings, sales,…"
-  },
-  {
-    "source": "remotive",
-    "title": "Relentlessly Curious Payments Operations Specialist",
-    "company": "YNAB",
-    "location": "USA",
-    "salary": "$75k - $95k",
-    "tags": [
-      "Finance",
-      "accounting",
-      "go",
-      "sql",
-      "teaching",
-      "AI/ML",
-      "documentation",
-      "bookkeeping",
-      "payroll",
-      "R",
-      "spreadsheets",
-      "fintech",
-      "financial services",
-      "shiny",
-      "diversity",
-      "banking",
-      "REST",
-      "insurance"
-    ],
-    "posted_at": "2026-12-17",
-    "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
-    "description": "About Us We’re YNAB (“why-nab”), a fintech company with a mission: to help people get good at money so they never worry about money again . For over 20 years, YNAB has been changing lives—and people can’t stop telling their friends about it. Think: debt paid off, marriages strengthened, goals achieved, stress erased, and sleep finally restored. But don’t just take our word for it—dive into our vi…"
-  },
-  {
-    "source": "weworkremotely",
-    "title": "Mortgage Originator - Team Leader - Remote",
-    "company": "Mortgage and Beyond",
-    "location": "USA Only",
-    "salary": "",
-    "tags": [
-      "Management and Finance",
-      "Full-Time"
-    ],
-    "posted_at": "2026-12-17",
-    "url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "description": "Headquarters: Dallas, Texas Job Description Job Description As a Team Lead: Learn to be a \"Business Owner\" - Recruit and inspire your Mortgage \"Team\" (with support and guidance) Help train and coach self-sourcing loan officers in prospecting, sales, conversions Help loan officers convert company generated leads Use our proprietary GoHighlevel \"Mortgage Book\" CRM with marketing automation, SMS, Em…"
   }
 ]
