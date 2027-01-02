@@ -1,6 +1,59 @@
 [
   {
     "source": "weworkremotely",
+    "title": "E-commerce & Operations Specialist (Shopify & AI)",
+    "company": "Dr. Dobias Healing Solutions Inc.",
+    "location": "Anywhere in the World",
+    "salary": "",
+    "tags": [
+      "Management and Finance",
+      "Full-Time"
+    ],
+    "posted_at": "2027-01-02",
+    "url": "https://weworkremotely.com/remote-jobs/dr-dobias-healing-solutions-inc-e-commerce-operations-specialist-shopify-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "description": "Headquarters: Canada URL: https://peterdobias.com Dr. Dobias Healing Solutions makes top-rated natural supplements and products for dogs (and the people who love them), backed by an outstanding reputation and thousands of five-star customer reviews. We're a small, organized, dog-loving team that takes pride in our work, has fun together, and values both great results and real free time with our d…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Applied AI Solution Architect (Remote Opportunity)",
+    "company": "VetsEZ",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-31",
+    "url": "https://remoteOK.com/remote-jobs/remote-applied-ai-solution-architect-remote-opportunity-vetsez-1139624",
+    "description": "We are currently looking for an Applied AI Solution Architect for a 100% remote position supporting a large federal government healthcare modernization project. This role designs, develops, and operationalizes AI-powered solutions across the Department of Veterans Affairs (VA) CCDSO portfolio. The architect will leverage large language models (LLMs), retrieval-augmented generation (RAG), agentic…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+    "company": "NVIDIA",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "devops"
+    ],
+    "posted_at": "2026-12-31",
+    "url": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+    "description": "NVIDIAâs Enterprise Products Group (EPG) is looking for a Cybersecurity AI Product Software Engineer to turn advances in AI into valuable new cybersecurity products, research, and field initiatives. You will combine hands-on software engineering, deep cybersecurity expertise, and product judgment to identify important security problems, build new approaches, kickstart new efforts, and discover…"
+  },
+  {
+    "source": "remoteok",
+    "title": "Senior Perception Software Engineer",
+    "company": "NVIDIA",
+    "location": "US Only",
+    "salary": "",
+    "tags": [
+      "programming"
+    ],
+    "posted_at": "2026-12-31",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+    "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can unde…"
+  },
+  {
+    "source": "weworkremotely",
     "title": "Senior DevOps Engineer - Robotics Simulation",
     "company": "NVIDIA",
     "location": "Canada Only",
@@ -619,58 +672,6 @@
     "posted_at": "2026-12-23",
     "url": "https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455",
     "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can unde…"
-  },
-  {
-    "source": "remoteok",
-    "title": "VP, AI Safety",
-    "company": "CrowdStrike",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "devops"
-    ],
-    "posted_at": "2026-12-23",
-    "url": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
-    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traff…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Senior Forward Deployed Engineer",
-    "company": "Vultr",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-12-23",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451",
-    "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage so…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Principal Software Engineer Cloud Networking",
-    "company": "Vultr",
-    "location": "US Only",
-    "salary": "",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-12-23",
-    "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
-    "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage so…"
-  },
-  {
-    "source": "remoteok",
-    "title": "Fraud Ops Analyst",
-    "company": "Sardine",
-    "location": "US Only",
-    "salary": "$95,000 - $120,000",
-    "tags": [
-      "programming"
-    ],
-    "posted_at": "2026-12-23",
-    "url": "https://remoteOK.com/remote-jobs/remote-fraud-ops-analyst-sardine-1139449",
-    "description": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations. Sardineâs platform is strengthened by one of the fastest-growing fraud consortiums in the market, spanning more than 6 billion profiled device…"
   },
   {
     "source": "weworkremotely",
